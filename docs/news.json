@@ -1,13 +1,141 @@
 {
-  "generated_at": "2026-11-28T12:38:09.317932+09:00",
+  "generated_at": "2026-11-29T11:43:46.542666+09:00",
   "items": [
     {
       "source": "hn",
-      "title": "Atari Homebrew Awards Cancelled",
-      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-      "time_iso": "2026-11-28T11:03:25+09:00",
-      "excerpt": "95 points ・ 66 comments",
+      "title": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "time_iso": "2026-11-29T09:09:06+09:00",
+      "excerpt": "29 points ・ 7 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "hn",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "url": "https://github.com/Zabaca/peat",
+      "time_iso": "2026-11-29T07:39:20+09:00",
+      "excerpt": "42 points ・ 8 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "tc",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "time_iso": "2026-11-29T07:28:01+09:00",
+      "excerpt": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
       "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "time_iso": "2026-11-29T07:12:15+09:00",
+      "excerpt": "199 points ・ 86 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "time_iso": "2026-11-29T06:41:36+09:00",
+      "excerpt": "116 points ・ 59 comments",
+      "trend_score": 0.8
+    },
+    {
+      "source": "hn",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "url": "https://archive95.net/",
+      "time_iso": "2026-11-29T06:17:51+09:00",
+      "excerpt": "66 points ・ 9 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "tc",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "time_iso": "2026-11-29T05:45:00+09:00",
+      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "time_iso": "2026-11-29T05:19:37+09:00",
+      "excerpt": "314 points ・ 105 comments",
+      "trend_score": 0.8667
+    },
+    {
+      "source": "hn",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "time_iso": "2026-11-29T05:07:37+09:00",
+      "excerpt": "291 points ・ 188 comments",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "time_iso": "2026-11-29T02:53:53+09:00",
+      "excerpt": "159 points ・ 96 comments",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "tc",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "time_iso": "2026-11-29T02:46:47+09:00",
+      "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "hn",
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "time_iso": "2026-11-29T02:12:25+09:00",
+      "excerpt": "204 points ・ 78 comments",
+      "trend_score": 0.5333
+    },
+    {
+      "source": "tc",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "time_iso": "2026-11-29T01:43:39+09:00",
+      "excerpt": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "trend_score": 0.75
+    },
+    {
+      "source": "hn",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "time_iso": "2026-11-29T00:55:54+09:00",
+      "excerpt": "666 points ・ 275 comments",
+      "trend_score": 0.4
+    },
+    {
+      "source": "tc",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "time_iso": "2026-11-28T23:00:00+09:00",
+      "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "time_iso": "2026-11-28T20:51:27+09:00",
+      "excerpt": "1142 points ・ 442 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "hn",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "time_iso": "2026-11-28T19:37:40+09:00",
+      "excerpt": "922 points ・ 359 comments",
+      "trend_score": 0.6
     },
     {
       "source": "itm",
@@ -16,62 +144,6 @@
       "time_iso": "2026-11-28T10:00:00+09:00",
       "excerpt": "ゆで太郎システムは、個人情報の漏えいリスクを理由に、約4000人が登録する「バースデークラブ」の終了を決めた。8年続けた制度を廃止する理由や、個人情報を持たずに顧客との関係を築く戦略を社長に聞いた。",
       "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "time_iso": "2026-11-28T08:06:29+09:00",
-      "excerpt": "178 points ・ 59 comments",
-      "trend_score": 0.9333
-    },
-    {
-      "source": "hn",
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "url": "https://tabernet.es/",
-      "time_iso": "2026-11-28T08:00:30+09:00",
-      "excerpt": "48 points ・ 20 comments",
-      "trend_score": 0.0667
-    },
-    {
-      "source": "hn",
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "url": "https://progrium.github.io/9ux/",
-      "time_iso": "2026-11-28T06:48:14+09:00",
-      "excerpt": "88 points ・ 22 comments",
-      "trend_score": 0.5333
-    },
-    {
-      "source": "hn",
-      "title": "The AT&T Unix PC (3B1) VM",
-      "url": "https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/",
-      "time_iso": "2026-11-28T04:40:33+09:00",
-      "excerpt": "68 points ・ 13 comments",
-      "trend_score": 0.2
-    },
-    {
-      "source": "hn",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "time_iso": "2026-11-28T03:02:45+09:00",
-      "excerpt": "249 points ・ 78 comments",
-      "trend_score": 0.6
-    },
-    {
-      "source": "hn",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "time_iso": "2026-11-28T00:40:31+09:00",
-      "excerpt": "457 points ・ 237 comments",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "hn",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "time_iso": "2026-11-28T00:01:50+09:00",
-      "excerpt": "336 points ・ 115 comments",
-      "trend_score": 0.2667
     },
     {
       "source": "itm",
@@ -122,14 +194,6 @@
       "trend_score": 0.5
     },
     {
-      "source": "hn",
-      "title": "Citroën Hydraulic System",
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-      "time_iso": "2026-11-27T12:10:19+09:00",
-      "excerpt": "145 points ・ 50 comments",
-      "trend_score": 0.4667
-    },
-    {
       "source": "itm",
       "title": "サブスクの「お試し→自動更新」は客を逃していた？　新規購読者数は「お試し→自動解約」比23％減　140万人で実験",
       "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003503/",
@@ -170,12 +234,20 @@
       "trend_score": 0.0833
     },
     {
+      "source": "hn",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "time_iso": "2026-11-27T06:08:12+09:00",
+      "excerpt": "22 points ・ 2 comments",
+      "trend_score": 0.2
+    },
+    {
       "source": "tc",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "time_iso": "2026-11-27T05:03:54+09:00",
       "excerpt": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips o",
-      "trend_score": 1.0
+      "trend_score": 0.5833
     },
     {
       "source": "tc",
@@ -183,7 +255,7 @@
       "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
       "time_iso": "2026-11-27T05:00:00+09:00",
       "excerpt": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital aff",
-      "trend_score": 0.9167
+      "trend_score": 0.5
     },
     {
       "source": "tc",
@@ -191,23 +263,15 @@
       "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
       "time_iso": "2026-11-27T04:31:50+09:00",
       "excerpt": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform",
-      "trend_score": 0.8333
+      "trend_score": 0.4167
     },
     {
       "source": "hn",
-      "title": "First images of the impact of DART asteroid deflection experiment",
-      "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-      "time_iso": "2026-11-27T02:24:37+09:00",
-      "excerpt": "193 points ・ 58 comments",
-      "trend_score": 0.1333
-    },
-    {
-      "source": "hn",
-      "title": "The Balatro Timeline",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "time_iso": "2026-11-27T02:20:27+09:00",
-      "excerpt": "120 points ・ 24 comments",
-      "trend_score": 0.8
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "time_iso": "2026-11-27T03:25:21+09:00",
+      "excerpt": "61 points ・ 5 comments",
+      "trend_score": 0.0667
     },
     {
       "source": "tc",
@@ -215,7 +279,7 @@
       "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
       "time_iso": "2026-11-27T02:00:00+09:00",
       "excerpt": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-      "trend_score": 0.75
+      "trend_score": 0.3333
     },
     {
       "source": "tc",
@@ -223,7 +287,7 @@
       "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
       "time_iso": "2026-11-27T01:00:00+09:00",
       "excerpt": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "trend_score": 0.6667
+      "trend_score": 0.25
     },
     {
       "source": "pk",
@@ -251,19 +315,11 @@
     },
     {
       "source": "pk",
-      "title": "さくらインターネット、AWSやAzureなど他クラウドでバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表",
+      "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表",
       "url": "https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html",
       "time_iso": "2026-11-27T00:42:36+09:00",
       "excerpt": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日めの基調講演で、新たなストレージサービス「Object Storage Suite」（OS2）...",
       "trend_score": 0.75
-    },
-    {
-      "source": "hn",
-      "title": "How WinHelp Files Work",
-      "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
-      "time_iso": "2026-11-26T21:51:37+09:00",
-      "excerpt": "15 points ・ 8 comments",
-      "trend_score": 0.4
     },
     {
       "source": "tc",
@@ -271,7 +327,7 @@
       "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
       "time_iso": "2026-11-26T07:44:32+09:00",
       "excerpt": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "trend_score": 0.5833
+      "trend_score": 0.1667
     },
     {
       "source": "tc",
@@ -279,55 +335,7 @@
       "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
       "time_iso": "2026-11-26T05:56:44+09:00",
       "excerpt": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outs",
-      "trend_score": 0.5
-    },
-    {
-      "source": "tc",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "time_iso": "2026-11-26T05:03:27+09:00",
-      "excerpt": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "tc",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "time_iso": "2026-11-26T04:54:57+09:00",
-      "excerpt": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "tc",
-      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-      "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-      "time_iso": "2026-11-26T04:54:32+09:00",
-      "excerpt": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
-      "trend_score": 0.25
-    },
-    {
-      "source": "tc",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "time_iso": "2026-11-26T04:44:24+09:00",
-      "excerpt": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly aut",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "tc",
-      "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-      "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
-      "time_iso": "2026-11-26T03:49:52+09:00",
-      "excerpt": "The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers.",
       "trend_score": 0.0833
-    },
-    {
-      "source": "hn",
-      "title": "Cyberpunk Television Shows",
-      "url": "https://shellzine.net/cyberpunk-television/",
-      "time_iso": "2026-11-26T01:32:28+09:00",
-      "excerpt": "42 points ・ 37 comments",
-      "trend_score": 0.7333
     },
     {
       "source": "pk",
@@ -347,19 +355,11 @@
     },
     {
       "source": "hn",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "time_iso": "2026-11-26T00:16:53+09:00",
-      "excerpt": "356 points ・ 225 comments",
-      "trend_score": 0.8667
-    },
-    {
-      "source": "hn",
-      "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-      "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-      "time_iso": "2026-11-25T02:55:27+09:00",
-      "excerpt": "54 points ・ 15 comments",
-      "trend_score": 0.3333
+      "title": "Tilapia are multi-jawed monsters",
+      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+      "time_iso": "2026-11-25T23:20:08+09:00",
+      "excerpt": "55 points ・ 6 comments",
+      "trend_score": 0.1333
     },
     {
       "source": "pk",
