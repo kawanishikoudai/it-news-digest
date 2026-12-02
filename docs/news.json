@@ -1,53 +1,349 @@
 {
-  "generated_at": "2026-12-01T19:17:02.198832+09:00",
+  "generated_at": "2026-12-03T02:06:59.637954+09:00",
   "items": [
     {
-      "source": "hn",
-      "title": "Hetzner Inference API",
-      "url": "https://www.hetzner.com/ai/inference-api/",
-      "time_iso": "2026-12-01T17:51:47+09:00",
-      "excerpt": "110 points ・ 30 comments",
-      "trend_score": 0.7333
-    },
-    {
-      "source": "hn",
-      "title": "Bob's Company",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "time_iso": "2026-12-01T17:46:34+09:00",
-      "excerpt": "30 points ・ 7 comments",
-      "trend_score": 0.4667
-    },
-    {
       "source": "tc",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "time_iso": "2026-12-01T17:30:00+09:00",
-      "excerpt": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "time_iso": "2026-12-03T02:02:00+09:00",
+      "excerpt": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
       "trend_score": 1.0
     },
     {
-      "source": "hn",
-      "title": "C++ Needs to Catch Up, and Fast",
-      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-      "time_iso": "2026-12-01T17:18:00+09:00",
-      "excerpt": "86 points ・ 58 comments",
-      "trend_score": 0.8
-    },
-    {
       "source": "tc",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "time_iso": "2026-12-01T17:00:00+09:00",
-      "excerpt": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "time_iso": "2026-12-03T02:00:02+09:00",
+      "excerpt": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
       "trend_score": 0.9167
     },
     {
       "source": "tc",
-      "title": "Eight Sleep offers free replacements after update disables some of its older devices",
-      "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
-      "time_iso": "2026-12-01T15:54:40+09:00",
-      "excerpt": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "time_iso": "2026-12-03T01:55:23+09:00",
+      "excerpt": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
       "trend_score": 0.8333
+    },
+    {
+      "source": "hn",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "time_iso": "2026-12-03T01:35:22+09:00",
+      "excerpt": "33 points ・ 9 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "hn",
+      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+      "time_iso": "2026-12-03T01:23:29+09:00",
+      "excerpt": "11 points ・ 0 comments",
+      "trend_score": 0.0667
+    },
+    {
+      "source": "hn",
+      "title": "AI 'Prepping' for the Medium Term",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "time_iso": "2026-12-03T01:04:33+09:00",
+      "excerpt": "44 points ・ 33 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "tc",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "time_iso": "2026-12-03T01:00:00+09:00",
+      "excerpt": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "trend_score": 0.75
+    },
+    {
+      "source": "pk",
+      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+      "time_iso": "2026-12-03T00:55:58+09:00",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE...",
+      "trend_score": 1.0
+    },
+    {
+      "source": "pk",
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "time_iso": "2026-12-03T00:53:35+09:00",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for...",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "time_iso": "2026-12-03T00:52:27+09:00",
+      "excerpt": "371 points ・ 240 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "time_iso": "2026-12-03T00:41:51+09:00",
+      "excerpt": "28 points ・ 33 comments",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "itm",
+      "title": "Sakana AIのAIチャットがスマホアプリに　無料で利用可能、有料プランも予定",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
+      "time_iso": "2026-12-03T00:12:20+09:00",
+      "excerpt": "Sakana AIは12月2日、公式のAIチャットアプリ「Sakana AIアプリ」をApp StoreとGoogle Playで公開した。Web版の「Sakana Chat」と同じ機能を備え、日本や米国など8カ国・地域で利用できる。ダウンロードと現在の機能は無料で、今後は有料プランも提供する予定。",
+      "trend_score": 1.0
+    },
+    {
+      "source": "itm",
+      "title": "メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動　第1弾はトレカの価値を調べるツールなど",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003654/",
+      "time_iso": "2026-12-02T23:59:13+09:00",
+      "excerpt": "メルカリは12月2日、AIを使って開発した新サービスをいち早く公開する場「mercari0」（メルカリゼロ）を立ち上げたと発表した。第1弾として、トレーディングカードの価値や損益を確認できる「T by mercari0」と、AIが商品を提案する「Q by mercari0」のβ版の提供を始めた",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "tc",
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "time_iso": "2026-12-02T23:50:26+09:00",
+      "excerpt": "Bolt, the Estonian transportation company,  is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "time_iso": "2026-12-02T23:48:05+09:00",
+      "excerpt": "124 points ・ 98 comments",
+      "trend_score": 0.8
+    },
+    {
+      "source": "tc",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "time_iso": "2026-12-02T23:35:00+09:00",
+      "excerpt": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "tc",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "time_iso": "2026-12-02T23:00:00+09:00",
+      "excerpt": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "trend_score": 0.5
+    },
+    {
+      "source": "tc",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "time_iso": "2026-12-02T22:01:50+09:00",
+      "excerpt": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "tc",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "time_iso": "2026-12-02T22:00:00+09:00",
+      "excerpt": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "tc",
+      "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+      "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+      "time_iso": "2026-12-02T22:00:00+09:00",
+      "excerpt": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+      "trend_score": 0.25
+    },
+    {
+      "source": "tc",
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "time_iso": "2026-12-02T22:00:00+09:00",
+      "excerpt": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "trend_score": 0.1667
+    },
+    {
+      "source": "hn",
+      "title": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "time_iso": "2026-12-02T21:37:23+09:00",
+      "excerpt": "579 points ・ 254 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "hn",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "time_iso": "2026-12-02T17:41:23+09:00",
+      "excerpt": "463 points ・ 99 comments",
+      "trend_score": 0.8667
+    },
+    {
+      "source": "itm",
+      "title": "スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最高裁が初判断",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
+      "time_iso": "2026-12-02T17:38:42+09:00",
+      "excerpt": "捜査機関が裁判所の令状に基づき、電子データの提出を命じる「電磁的記録提供命令」を巡り、最高裁第1小法廷は、提供側にスマートフォンのロック解除のみを求めた運用は「違法」とする決定を出した。",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "itm",
+      "title": "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+      "time_iso": "2026-12-02T17:20:27+09:00",
+      "excerpt": "秘匿性の高い通信アプリを使ってクレジットカード情報などを公開し売買したとして、京都府警は12月2日、不正アクセス禁止法違反の疑いで高校生の少年（16）＝京都府精華町＝を逮捕した。",
+      "trend_score": 0.75
+    },
+    {
+      "source": "itm",
+      "title": "「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003645/",
+      "time_iso": "2026-12-02T17:00:15+09:00",
+      "excerpt": "HENNGEは出社1日あたりの手当を、導入時の5倍となる5000円まで引き上げた。義務化せず手当で出社を促す理由や出社率の変化、新宿への本社移転の狙いを同社に聞いた。",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "tc",
+      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+      "time_iso": "2026-12-02T16:00:00+09:00",
+      "excerpt": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good fo",
+      "trend_score": 0.0833
+    },
+    {
+      "source": "itm",
+      "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+      "time_iso": "2026-12-02T15:21:43+09:00",
+      "excerpt": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "itm",
+      "title": "ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+      "time_iso": "2026-12-02T15:08:55+09:00",
+      "excerpt": "VIEW's NETとビューカードアプリのサービスは一時停止しており、利用者からは「引き落とし額が分からなくて困っている」といった声が出ている。",
+      "trend_score": 0.5
+    },
+    {
+      "source": "itm",
+      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "time_iso": "2026-12-02T14:32:51+09:00",
+      "excerpt": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、検索の「優先するニュース提供元」とDiscoverの「フォロー」を「Favori",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "hn",
+      "title": "TinyGo 0.45.0",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "time_iso": "2026-12-02T12:49:59+09:00",
+      "excerpt": "277 points ・ 38 comments",
+      "trend_score": 0.5333
+    },
+    {
+      "source": "itm",
+      "title": "「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+      "time_iso": "2026-12-02T12:00:00+09:00",
+      "excerpt": "香港大学に所属する研究者らが発表した論文「When Less Is More: Managing AI Adoption with Adaptive Incentive Design」は、従業員に社内AIの利用ノルマを与えた場合、現場の利用実態や業績がどう変化するかを分析した研究報告だ。",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "itm",
+      "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+      "time_iso": "2026-12-02T12:00:00+09:00",
+      "excerpt": "パスワード管理ツール「1Password」のセキュリティ研究チーム「Off-by-1 Labs」が8月に発表した論文「LLM-Generated Patches for Complex, Novel Vulnerabilities are Often F.L.A.W.E.D.」は、AIが生成する修正パッチが、脆弱性をど",
+      "trend_score": 0.25
+    },
+    {
+      "source": "hn",
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "time_iso": "2026-12-02T11:50:06+09:00",
+      "excerpt": "314 points ・ 92 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "itm",
+      "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+      "time_iso": "2026-12-02T11:40:52+09:00",
+      "excerpt": "Amazonは、総パラメータ数1.1兆のオープンウェイトAIモデル「Ergo」を発表した。コーディングやAIエージェント向けで、Hugging Faceで重みを公開しており、商用利用も可能だ。Amazon Bedrockでは独自チップ「Trainium3」で毎秒400トークン以上を出力し、入力1ドル／出力3ドル（100",
+      "trend_score": 0.1667
+    },
+    {
+      "source": "hn",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "time_iso": "2026-12-02T10:56:11+09:00",
+      "excerpt": "392 points ・ 182 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "itm",
+      "title": "NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表　SpaceXと共同設計",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/",
+      "time_iso": "2026-12-02T10:23:25+09:00",
+      "excerpt": "NVIDIAは、軌道上データセンター向けの計算基盤「NVIDIA Space Computing」を発表した。中核の「NVIDIA Kyber Galaxy」はSpaceXと共同設計し、「Vera Rubin NVL72」の性能を3分の1のサイズで宇宙仕様に落とし込む。太陽光発電と放射冷却を活用し、地上からの推論や地理",
+      "trend_score": 0.0833
+    },
+    {
+      "source": "pk",
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "time_iso": "2026-12-02T05:43:56+09:00",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ...",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "hn",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "time_iso": "2026-12-02T05:39:45+09:00",
+      "excerpt": "351 points ・ 116 comments",
+      "trend_score": 0.2
+    },
+    {
+      "source": "pk",
+      "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
+      "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+      "time_iso": "2026-12-02T05:39:36+09:00",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt Garm...",
+      "trend_score": 0.75
+    },
+    {
+      "source": "pk",
+      "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
+      "url": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+      "time_iso": "2026-12-02T05:36:35+09:00",
+      "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共...",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "time_iso": "2026-12-02T02:52:30+09:00",
+      "excerpt": "1705 points ・ 665 comments",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "time_iso": "2026-12-02T01:55:20+09:00",
+      "excerpt": "687 points ・ 152 comments",
+      "trend_score": 0.1333
     },
     {
       "source": "pk",
@@ -55,239 +351,7 @@
       "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
       "time_iso": "2026-12-01T15:09:38+09:00",
       "excerpt": "Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する...",
-      "trend_score": 1.0
-    },
-    {
-      "source": "tc",
-      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-      "time_iso": "2026-12-01T15:00:00+09:00",
-      "excerpt": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
-      "trend_score": 0.75
-    },
-    {
-      "source": "hn",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "time_iso": "2026-12-01T12:08:58+09:00",
-      "excerpt": "160 points ・ 34 comments",
-      "trend_score": 0.8667
-    },
-    {
-      "source": "itm",
-      "title": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める　SUUMOの打開策は“理想の家生成AI”",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
-      "time_iso": "2026-12-01T11:51:53+09:00",
-      "excerpt": "リクルートが、生成AIで理想の住まいを約3分で描く無料アプリを提供開始。先行体験では、家づくりに対する夫婦間の温度差が縮まった事例もあった。開発者にサービスの狙いや技術面での工夫を聞いた。",
-      "trend_score": 1.0
-    },
-    {
-      "source": "itm",
-      "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？　GMOペパボに聞いてみたけれど……",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
-      "time_iso": "2026-12-01T11:28:54+09:00",
-      "excerpt": "「なぜ平文で保存していたのか」「2026年にあり得ない実装」といった声が出ている。",
-      "trend_score": 0.9167
-    },
-    {
-      "source": "itm",
-      "title": "日本版DBS、システム開発し直し　改修断念、本格稼働は1年程度後ろ倒し　脆弱性受け",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
-      "time_iso": "2026-12-01T11:15:38+09:00",
-      "excerpt": "子供と接する仕事に就く人の性犯罪歴を雇用主側が確認する「日本版DBS」制度のシステムに脆弱（ぜいじゃく）性が見つかった問題で、こども家庭庁は12月1日、新たにシステムを開発し直すと発表した。",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "itm",
-      "title": "SES「エンジニアのミカタ」自己破産へ　Xで「経歴詐称」告発後、約2カ月で破綻",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
-      "time_iso": "2026-12-01T10:33:34+09:00",
-      "excerpt": "同社はITエンジニアを顧客企業に常駐させるSES業者。「ITエンジニアの生涯所得を1億円UPさせる」「エンジニアへの還元率83％」を掲げ、エンジニアへの高還元を売りにしていた。",
-      "trend_score": 0.75
-    },
-    {
-      "source": "itm",
-      "title": "国費1480億円の“日本版スターリンク”始動　主導・楽天が挑む2年4カ月の大勝負",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
-      "time_iso": "2026-12-01T10:00:00+09:00",
-      "excerpt": "11月9日、楽天モバイルと米AST SpaceMobileが新会社Rakuten ASTを設立し、総務省が1480億円を補助する衛星ダイレクト通信サービス整備事業「J-LEO」の衛星網構築に向けた活動を開始した。",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "hn",
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-      "time_iso": "2026-12-01T09:50:51+09:00",
-      "excerpt": "168 points ・ 98 comments",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "hn",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "url": "https://adventofpuzzles.io/",
-      "time_iso": "2026-12-01T09:01:11+09:00",
-      "excerpt": "237 points ・ 59 comments",
-      "trend_score": 0.4
-    },
-    {
-      "source": "itm",
-      "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約　BBCやAP通信など",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
-      "time_iso": "2026-12-01T08:31:38+09:00",
-      "excerpt": "Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれないが、今後提携を拡大する方針だ。",
       "trend_score": 0.5833
-    },
-    {
-      "source": "tc",
-      "title": "Allstate’s tech outage enters second week as some systems come back online",
-      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-      "time_iso": "2026-12-01T08:27:25+09:00",
-      "excerpt": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "itm",
-      "title": "IIJ、ISP向けメールシステムに不正アクセス　メアドとパスワード最大30万件超漏えいか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003581/",
-      "time_iso": "2026-12-01T08:06:15+09:00",
-      "excerpt": "愛媛CATVやコスモスネットワーク（運営：四国中央テレビ）など同サービスを利用する各社が、ユーザー向けにパスワードの変更などを求める通知を出している。",
-      "trend_score": 0.5
-    },
-    {
-      "source": "hn",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "time_iso": "2026-12-01T08:00:42+09:00",
-      "excerpt": "270 points ・ 131 comments",
-      "trend_score": 0.6
-    },
-    {
-      "source": "hn",
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "time_iso": "2026-12-01T07:58:26+09:00",
-      "excerpt": "426 points ・ 285 comments",
-      "trend_score": 0.9333
-    },
-    {
-      "source": "hn",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "time_iso": "2026-12-01T07:55:32+09:00",
-      "excerpt": "649 points ・ 324 comments",
-      "trend_score": 1.0
-    },
-    {
-      "source": "itm",
-      "title": "Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
-      "time_iso": "2026-12-01T07:52:34+09:00",
-      "excerpt": "Googleは、Google検索やマップ、ショッピングなどの利用履歴について、履歴の保存を維持したまま生成AIモデルのトレーニングへの利用だけを拒否できる新設定を追加すると発表した。今後数カ月かけて世界で段階的に提供する",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "tc",
-      "title": "Nine European gadgets worth gifting this holiday season",
-      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
-      "time_iso": "2026-12-01T07:40:40+09:00",
-      "excerpt": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your ",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "hn",
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "url": "https://bel.belfortlabs.com/",
-      "time_iso": "2026-12-01T07:27:19+09:00",
-      "excerpt": "183 points ・ 77 comments",
-      "trend_score": 0.0667
-    },
-    {
-      "source": "itm",
-      "title": "Google、アカウントの誤凍結対策を強化　AI利用による停止騒動を受け、SMS認証を拡大",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
-      "time_iso": "2026-12-01T07:21:03+09:00",
-      "excerpt": "Googleは、不正利用を検知する自動システムの誤作動によるアカウント停止対策を強化すると発表した。AI開発環境「Antigravity」利用時の停止騒動を受けたもので、AI利用とは無関係と説明。30日からSMS認証による復旧対象を大幅に拡大し、ユーザー自身が数秒で復旧できるケースを増やすと告知した。",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "itm",
-      "title": "「食べチョク」不正アクセス　退会者含む個人情報漏えい　生産者の口座情報なども",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003578/",
-      "time_iso": "2026-12-01T07:14:20+09:00",
-      "excerpt": "対象は現会員に加え、会員登録をせずに購入した人、退会した人、届け先の人、生産者、ふるさと納税の利用者も含む。人数は「精査中」で、確定次第公表する。",
-      "trend_score": 0.25
-    },
-    {
-      "source": "itm",
-      "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
-      "time_iso": "2026-12-01T06:45:54+09:00",
-      "excerpt": "Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで明らかにした。セキュリティやアライメント強化のための自主措置で、連邦レベルのAI規制5原則も提案。公開は同社の暗号解読に関するうわさが広がる最中だった。",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "hn",
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "url": "https://usb2shell.com/",
-      "time_iso": "2026-12-01T06:26:04+09:00",
-      "excerpt": "271 points ・ 115 comments",
-      "trend_score": 0.2667
-    },
-    {
-      "source": "tc",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "time_iso": "2026-12-01T06:17:40+09:00",
-      "excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no",
-      "trend_score": 0.5
-    },
-    {
-      "source": "tc",
-      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-      "time_iso": "2026-12-01T05:59:55+09:00",
-      "excerpt": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of ",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "tc",
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "time_iso": "2026-12-01T05:09:28+09:00",
-      "excerpt": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "hn",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "time_iso": "2026-12-01T04:48:01+09:00",
-      "excerpt": "462 points ・ 176 comments",
-      "trend_score": 0.5333
-    },
-    {
-      "source": "tc",
-      "title": "Automattic’s troubles continue with more layoffs, sources say",
-      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-      "time_iso": "2026-12-01T04:14:57+09:00",
-      "excerpt": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
-      "trend_score": 0.25
-    },
-    {
-      "source": "tc",
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "time_iso": "2026-12-01T02:28:24+09:00",
-      "excerpt": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "tc",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "time_iso": "2026-12-01T02:00:00+09:00",
-      "excerpt": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from",
-      "trend_score": 0.0833
     },
     {
       "source": "pk",
@@ -295,23 +359,15 @@
       "url": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
       "time_iso": "2026-12-01T00:38:48+09:00",
       "excerpt": "Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しま...",
-      "trend_score": 0.9167
+      "trend_score": 0.5
     },
     {
       "source": "hn",
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "time_iso": "2026-11-30T22:35:52+09:00",
-      "excerpt": "509 points ・ 1005 comments",
-      "trend_score": 0.2
-    },
-    {
-      "source": "itm",
-      "title": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し　メンテ明けないまま20年の歴史に幕",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003561/",
-      "time_iso": "2026-11-30T15:41:17+09:00",
-      "excerpt": "システム老朽化のため27年3月29日にサービスを終了する予定だったが、不正アクセスの影響で約5カ月前倒しになった。",
-      "trend_score": 0.0833
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "time_iso": "2026-11-30T20:52:50+09:00",
+      "excerpt": "661 points ・ 645 comments",
+      "trend_score": 0.4
     },
     {
       "source": "pk",
@@ -319,7 +375,7 @@
       "url": "https://www.publickey1.jp/blog/26/mcp39.html",
       "time_iso": "2026-11-30T00:08:08+09:00",
       "excerpt": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを...",
-      "trend_score": 0.8333
+      "trend_score": 0.4167
     },
     {
       "source": "pk",
@@ -327,22 +383,6 @@
       "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
       "time_iso": "2026-11-30T00:06:36+09:00",
       "excerpt": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ...",
-      "trend_score": 0.75
-    },
-    {
-      "source": "hn",
-      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
-      "url": "https://github.com/Th0rgal/satmux",
-      "time_iso": "2026-11-29T18:50:16+09:00",
-      "excerpt": "117 points ・ 14 comments",
-      "trend_score": 0.1333
-    },
-    {
-      "source": "hn",
-      "title": "Chez Scheme from a Clojurian Perspective",
-      "url": "https://get-aksh.com/blog/chez-from-a-clojurian-perspective",
-      "time_iso": "2026-11-29T13:30:22+09:00",
-      "excerpt": "7 points ・ 5 comments",
       "trend_score": 0.3333
     },
     {
@@ -351,7 +391,7 @@
       "url": "https://www.publickey1.jp/blog/26/post_311.html",
       "time_iso": "2026-11-27T00:50:16+09:00",
       "excerpt": "さくらインターネットは11月25日と26日の2日間、同社にとって初のパートナーやデベロッパー向け大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催しました。 2日目となる「Cloud/AI Day」の基...",
-      "trend_score": 0.6667
+      "trend_score": 0.25
     },
     {
       "source": "pk",
@@ -359,7 +399,7 @@
       "url": "https://www.publickey1.jp/blog/26/post_310.html",
       "time_iso": "2026-11-27T00:47:22+09:00",
       "excerpt": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催し、さくらのクラウドに関して東京リージョンの第三ゾーン、新ネットワーク基盤や新データベースサービスの...",
-      "trend_score": 0.5833
+      "trend_score": 0.1667
     },
     {
       "source": "pk",
@@ -367,46 +407,6 @@
       "url": "https://www.publickey1.jp/blog/26/aiai_1.html",
       "time_iso": "2026-11-27T00:45:31+09:00",
       "excerpt": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。 ...",
-      "trend_score": 0.5
-    },
-    {
-      "source": "pk",
-      "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表",
-      "url": "https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html",
-      "time_iso": "2026-11-27T00:42:36+09:00",
-      "excerpt": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日めの基調講演で、新たなストレージサービス「Object Storage Suite」（OS2）...",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "pk",
-      "title": "MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
-      "url": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
-      "time_iso": "2026-11-26T00:29:05+09:00",
-      "excerpt": "AIエージェントと外部ツールを接続する業界標準となっているMCP（Model Context Protocol）に、新機能として「Skills over MCP」がβ版として追加されました。 Skills over MCPを利用することで、...",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "pk",
-      "title": "「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース",
-      "url": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
-      "time_iso": "2026-11-26T00:27:15+09:00",
-      "excerpt": "Googleは、Google WorkspaceをAIエージェントが操作するためのインターフェイスとして「Google Workspace MCP Server」と「Google Workspace CLI」が正式版になったことを発表しまし...",
-      "trend_score": 0.25
-    },
-    {
-      "source": "pk",
-      "title": "AWS、DynamoDB互換データベースをローカルマシンで構築可能にするオープンソース「ExtendDB」がバージョン1.0に到達",
-      "url": "https://www.publickey1.jp/blog/26/awsdynamodbextenddb10.html",
-      "time_iso": "2026-11-25T00:19:30+09:00",
-      "excerpt": "Amazon Web Services（AWS）は、同社がクラウドサービスとして提供しているNoSQLデータベース「Amazon DynamoDB」の互換データベースを、Windows、Linux、macOSなどのOSに対応したユーザーのロ...",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "pk",
-      "title": "jQuery 4.1正式版がリリース、内部実装をquerySelectorAllに統一でより高速に。jQuery 3.x系最後となるjQuery 3.8も同時リリース",
-      "url": "https://www.publickey1.jp/blog/26/jquery_41queryselectoralljquery_3xjquery_38.html",
-      "time_iso": "2026-11-25T00:15:39+09:00",
-      "excerpt": "jQuery開発チームは、JavaScriptライブラリ「jQuery」の最新版となる「jQuery 4.1」正式版のリリースを発表しました。 また同時にjQuery 3.x系の最後のリリースとなる「jQuery 3.8」も同時にリリースし...",
       "trend_score": 0.0833
     }
   ],
