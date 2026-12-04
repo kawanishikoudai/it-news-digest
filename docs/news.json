@@ -1,21 +1,261 @@
 {
-  "generated_at": "2026-12-04T06:15:29.357438+09:00",
+  "generated_at": "2026-12-04T19:51:38.736395+09:00",
   "items": [
+    {
+      "source": "itm",
+      "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+      "time_iso": "2026-12-04T18:48:16+09:00",
+      "excerpt": "楽天証券は12月4日、顧客情報の漏えいに関する第3報で、預り資産に被害が出た場合に補償を検討するとした。一律の見舞金を支払うかどうかは、現時点で決まっていないという。",
+      "trend_score": 1.0
+    },
+    {
+      "source": "itm",
+      "title": "109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
+      "time_iso": "2026-12-04T18:41:36+09:00",
+      "excerpt": "公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館する。",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "time_iso": "2026-12-04T18:34:13+09:00",
+      "excerpt": "27 points ・ 6 comments",
+      "trend_score": 0.8667
+    },
+    {
+      "source": "itm",
+      "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+      "time_iso": "2026-12-04T18:19:48+09:00",
+      "excerpt": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "hn",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "time_iso": "2026-12-04T18:15:31+09:00",
+      "excerpt": "80 points ・ 20 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "tc",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "time_iso": "2026-12-04T17:50:43+09:00",
+      "excerpt": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "time_iso": "2026-12-04T16:29:18+09:00",
+      "excerpt": "63 points ・ 27 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "hn",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "time_iso": "2026-12-04T16:24:44+09:00",
+      "excerpt": "172 points ・ 151 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "itm",
+      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+      "time_iso": "2026-12-04T15:59:52+09:00",
+      "excerpt": "NTTデータは12月4日、京都銀行の顧客情報が漏えいしたローン申し込みシステムについて、京都銀行を含む8つの金融機関でサービスが止まっているとITmedia NEWSの取材に回答した。10月と11月に起きた別の不正アクセスとの関連はないという。",
+      "trend_score": 0.75
+    },
+    {
+      "source": "hn",
+      "title": "Future of Software Is Open Source",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "time_iso": "2026-12-04T15:34:56+09:00",
+      "excerpt": "97 points ・ 65 comments",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "itm",
+      "title": "暗号資産大手Coinbaseが「コードレッド」　耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
+      "time_iso": "2026-12-04T14:51:49+09:00",
+      "excerpt": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "time_iso": "2026-12-04T14:16:56+09:00",
+      "excerpt": "261 points ・ 142 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "itm",
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "time_iso": "2026-12-04T14:08:28+09:00",
+      "excerpt": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "itm",
+      "title": "スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入　“パスキー乗っ取り”対策に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
+      "time_iso": "2026-12-04T14:03:01+09:00",
+      "excerpt": "スマートフォンのマイナンバーカードを使って本人確認できる仕組み「Digital Credentials API」（DC API）を、フリマアプリ「メルカリ」のWeb版に導入した。",
+      "trend_score": 0.5
+    },
+    {
+      "source": "hn",
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "time_iso": "2026-12-04T13:17:06+09:00",
+      "excerpt": "98 points ・ 3 comments",
+      "trend_score": 0.5333
+    },
+    {
+      "source": "itm",
+      "title": "ITシステムの「暗号破り」、AIで早まる恐れ　米政府とIT大手が勧告　仮想通貨は暴落",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
+      "time_iso": "2026-12-04T12:15:30+09:00",
+      "excerpt": "人工知能（AI）が悪用される懸念を背景に、米政府と米IT大手がそれぞれ、官民のサイバーセキュリティ強化を前倒しで進めるよう促す「勧告」を出した。",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "itm",
+      "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止　「VIVANT」公開の週末に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
+      "time_iso": "2026-12-04T11:59:47+09:00",
+      "excerpt": "12月4日?6日上映分の新規チケット販売を停止。4日は「VIVANT」の公開日だが、109シネマズでのこの週末の当日券購入の可能性は封じられた。",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "itm",
+      "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる　「AIを活用した最先端の対策」後に再開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
+      "time_iso": "2026-12-04T11:38:47+09:00",
+      "excerpt": "富岳の運用は11月14日から停止中。「AIを活用した最先端のセキュリティ対策」などを講じた上で、再開を判断するとしている。",
+      "trend_score": 0.25
+    },
+    {
+      "source": "hn",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "time_iso": "2026-12-04T11:12:12+09:00",
+      "excerpt": "731 points ・ 165 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "itm",
+      "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+      "time_iso": "2026-12-04T10:47:40+09:00",
+      "excerpt": "OpenAIは、AIモデルのアライメント評価手法を解説するブログを公開した。既知リスクの定型テスト、学習・運用時の行動監視、AIエージェントによる敵対的監査の3手法を組み合わせているという。高性能化に伴いAIがテストを見抜く割合が高まっており、評価手法の改善に注力する方針だ。",
+      "trend_score": 0.1667
+    },
+    {
+      "source": "itm",
+      "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+      "time_iso": "2026-12-04T10:41:06+09:00",
+      "excerpt": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。",
+      "trend_score": 0.0833
+    },
+    {
+      "source": "hn",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "time_iso": "2026-12-04T09:55:48+09:00",
+      "excerpt": "611 points ・ 295 comments",
+      "trend_score": 0.8
+    },
+    {
+      "source": "tc",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "time_iso": "2026-12-04T09:38:56+09:00",
+      "excerpt": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before th",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "tc",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "time_iso": "2026-12-04T09:35:52+09:00",
+      "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affai",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "tc",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "time_iso": "2026-12-04T09:14:12+09:00",
+      "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecutio",
+      "trend_score": 0.75
+    },
+    {
+      "source": "tc",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "time_iso": "2026-12-04T08:49:46+09:00",
+      "excerpt": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "tc",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "time_iso": "2026-12-04T07:46:02+09:00",
+      "excerpt": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throug",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "tc",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "time_iso": "2026-12-04T07:22:38+09:00",
+      "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "trend_score": 0.5
+    },
+    {
+      "source": "tc",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "time_iso": "2026-12-04T07:10:01+09:00",
+      "excerpt": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account a",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "tc",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "time_iso": "2026-12-04T06:58:21+09:00",
+      "excerpt": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "tc",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "time_iso": "2026-12-04T06:43:28+09:00",
+      "excerpt": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4",
+      "trend_score": 0.25
+    },
     {
       "source": "hn",
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "time_iso": "2026-12-04T05:30:54+09:00",
-      "excerpt": "17 points ・ 8 comments",
-      "trend_score": 0.4
-    },
-    {
-      "source": "hn",
-      "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency",
-      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-      "time_iso": "2026-12-04T05:15:19+09:00",
-      "excerpt": "42 points ・ 8 comments",
-      "trend_score": 0.4667
+      "excerpt": "341 points ・ 72 comments",
+      "trend_score": 0.3333
     },
     {
       "source": "tc",
@@ -23,7 +263,7 @@
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "time_iso": "2026-12-04T04:59:55+09:00",
       "excerpt": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "trend_score": 1.0
+      "trend_score": 0.1667
     },
     {
       "source": "tc",
@@ -31,159 +271,39 @@
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
       "time_iso": "2026-12-04T04:52:11+09:00",
       "excerpt": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "trend_score": 0.9167
-    },
-    {
-      "source": "hn",
-      "title": "NixOS 26.11",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "time_iso": "2026-12-04T04:24:34+09:00",
-      "excerpt": "155 points ・ 59 comments",
-      "trend_score": 0.9333
-    },
-    {
-      "source": "tc",
-      "title": "YouTube TV’s base plan price is increasing by $7",
-      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-      "time_iso": "2026-12-04T04:10:41+09:00",
-      "excerpt": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "tc",
-      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-      "time_iso": "2026-12-04T04:02:41+09:00",
-      "excerpt": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-      "trend_score": 0.75
-    },
-    {
-      "source": "hn",
-      "title": "Flux 3.1 Image",
-      "url": "https://bfl.ai/blog/flux-3-1",
-      "time_iso": "2026-12-04T03:30:20+09:00",
-      "excerpt": "40 points ・ 6 comments",
-      "trend_score": 0.0667
+      "trend_score": 0.0833
     },
     {
       "source": "hn",
       "title": "Post-quantum key exchange in Tailscale v1.106",
       "url": "https://tailscale.com/blog/pqc-key-exchange",
       "time_iso": "2026-12-04T03:29:02+09:00",
-      "excerpt": "156 points ・ 27 comments",
-      "trend_score": 0.7333
-    },
-    {
-      "source": "tc",
-      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-      "time_iso": "2026-12-04T03:00:00+09:00",
-      "excerpt": "Pillowfort will be available users aged 18 and above at launch",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "tc",
-      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-      "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-      "time_iso": "2026-12-04T02:40:44+09:00",
-      "excerpt": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "tc",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "time_iso": "2026-12-04T02:36:34+09:00",
-      "excerpt": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "trend_score": 0.5
-    },
-    {
-      "source": "hn",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "time_iso": "2026-12-04T02:32:51+09:00",
-      "excerpt": "504 points ・ 118 comments",
-      "trend_score": 1.0
-    },
-    {
-      "source": "tc",
-      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-      "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
-      "time_iso": "2026-12-04T02:25:40+09:00",
-      "excerpt": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
-      "trend_score": 0.4167
+      "excerpt": "442 points ・ 76 comments",
+      "trend_score": 0.1333
     },
     {
       "source": "hn",
       "title": "Rex is now available to everyone",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "time_iso": "2026-12-04T02:20:53+09:00",
-      "excerpt": "405 points ・ 166 comments",
-      "trend_score": 0.8
-    },
-    {
-      "source": "tc",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "time_iso": "2026-12-04T01:40:08+09:00",
-      "excerpt": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid co",
-      "trend_score": 0.3333
+      "excerpt": "885 points ・ 302 comments",
+      "trend_score": 0.4
     },
     {
       "source": "hn",
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "time_iso": "2026-12-04T01:37:44+09:00",
-      "excerpt": "306 points ・ 104 comments",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "tc",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "time_iso": "2026-12-04T01:27:49+09:00",
-      "excerpt": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "trend_score": 0.25
-    },
-    {
-      "source": "hn",
-      "title": "How Far Behind Are Open-Weight Models?",
+      "title": "How far behind are open-weight models?",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "time_iso": "2026-12-04T01:22:57+09:00",
-      "excerpt": "360 points ・ 296 comments",
-      "trend_score": 0.8667
+      "excerpt": "679 points ・ 539 comments",
+      "trend_score": 0.4667
     },
     {
       "source": "hn",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "time_iso": "2026-12-04T00:52:34+09:00",
-      "excerpt": "330 points ・ 109 comments",
-      "trend_score": 0.6
-    },
-    {
-      "source": "tc",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "time_iso": "2026-12-04T00:48:02+09:00",
-      "excerpt": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controve",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "tc",
-      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-      "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-      "time_iso": "2026-12-04T00:44:54+09:00",
-      "excerpt": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
-      "trend_score": 0.0833
-    },
-    {
-      "source": "hn",
-      "title": "Fingerprinting Chess Players by Their Move Timings",
-      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
-      "time_iso": "2026-12-04T00:40:53+09:00",
-      "excerpt": "21 points ・ 7 comments",
-      "trend_score": 0.1333
+      "excerpt": "508 points ・ 170 comments",
+      "trend_score": 0.0667
     },
     {
       "source": "pk",
@@ -206,120 +326,8 @@
       "title": "Cloudflare will be fully post-quantum in 2027",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "time_iso": "2026-12-03T21:26:38+09:00",
-      "excerpt": "664 points ・ 371 comments",
-      "trend_score": 0.5333
-    },
-    {
-      "source": "itm",
-      "title": "カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
-      "time_iso": "2026-12-03T19:00:06+09:00",
-      "excerpt": "動画生成AI「Kling 4.0」は、プロンプトで指示するだけでなく、AIアシスタントと“壁打ち”しながら映像を詰めていけるようになった。カット割りやアングルの指定、日本語のリップシンクはどこまで通用するのか。筆者自身の声を登録して、トーク動画の生成にも挑んでみた。一発生成の完成度の先に見えてきたのは、映像制作の“やり",
-      "trend_score": 1.0
-    },
-    {
-      "source": "itm",
-      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
-      "time_iso": "2026-12-03T17:34:37+09:00",
-      "excerpt": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。",
-      "trend_score": 0.9167
-    },
-    {
-      "source": "itm",
-      "title": "韓国で広がる「AI眼鏡」不正受験　レンタル業者の正体は高校生　1カ月で26万円の収入　ソウルからヨボセヨ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003680/",
-      "time_iso": "2026-12-03T13:20:00+09:00",
-      "excerpt": "韓国大学入試の2日前。人工知能（AI）を活用した不正受験の懸念が広がる問題を取材するにあたり、スマートグラス（AI眼鏡）を体験してみようとレンタル業者に連絡を取った。事業主は、自身も受験生という高校3年の男子生徒だったのだ。",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "itm",
-      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-      "time_iso": "2026-12-03T13:06:27+09:00",
-      "excerpt": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結したと発表した。8月に示した提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する。新契約では、モデルや出力の利用に関する保護策を強化した。",
-      "trend_score": 0.75
-    },
-    {
-      "source": "itm",
-      "title": "「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点　その狙いは",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
-      "time_iso": "2026-12-03T12:35:56+09:00",
-      "excerpt": "米Qualcommの日本法人クアルコムジャパンは12月1日、ロボット開発拠点「Qualcomm Japan Robotics Center」の開所イベントを東京都内で開いた。登壇した米本社の幹部は、日本の産業界をフィジカルAIの「最良のパートナー」と位置付けた。",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "itm",
-      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-      "time_iso": "2026-12-03T12:00:00+09:00",
-      "excerpt": "ルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Reshape Temporal Experience」は、生成AIを普段の仕事に使っている人たちの時間の使い方がどう変わり、浮い",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "itm",
-      "title": "不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
-      "time_iso": "2026-12-03T11:46:17+09:00",
-      "excerpt": "再委託先であるアクルが提供する不正ログイン対策サービス「ASUKA Account Protection」に第三者が不正アクセスしたことが原因という。",
-      "trend_score": 0.5
-    },
-    {
-      "source": "itm",
-      "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に　モバイルアプリも刷新",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
-      "time_iso": "2026-12-03T10:59:29+09:00",
-      "excerpt": "OpenAIは、ChatGPTの常駐型AIエージェント「dots」の提供対象を日本を含む世界の「Plus」（月額20ドル）ユーザーへ拡大すると発表した。会話していない間もバックグラウンドで作業を継続し、新たに作業状況を確認できる「Activity」画面や1Password連携を追加。モバイルアプリのUIも刷新した。",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "itm",
-      "title": "「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ　認証情報悪用されたか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/",
-      "time_iso": "2026-12-03T10:34:37+09:00",
-      "excerpt": "アプリから接続するポイント残高照会用の顧客情報管理システムのサーバが不正アクセスを受けた。",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "itm",
-      "title": "米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告　AIによる暗号研究の進展受け",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
-      "time_iso": "2026-12-03T09:51:45+09:00",
-      "excerpt": "米国家安全保障局（NSA）は、最先端AIによる暗号研究の進展を受け、国家安全保障システムの耐量子暗号（PQC）への移行を直ちに加速するよう勧告した。現在の暗号に直ちに広範な脅威をもたらすものではないと評価しつつ、計画的な移行を促している。",
-      "trend_score": 0.25
-    },
-    {
-      "source": "itm",
-      "title": "「109シネマズ」に不正アクセス、個人情報9万件漏えいか　チケットWeb販売いまだ停止、窓口か券売機のみに",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
-      "time_iso": "2026-12-03T09:51:39+09:00",
-      "excerpt": "オンラインチケット販売は1日夕から停止している。3日上映分のチケットは、劇場窓口と自動券売機で販売する。",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "itm",
-      "title": "京都銀行、ローン申込者情報1万人分漏えい　免許証やマイナ画像26人分も　NTTデータのシステムに不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
-      "time_iso": "2026-12-03T09:10:46+09:00",
-      "excerpt": "26人分は、運転免許証やマイナンバーカードなど本人確認書類の画像データも漏れた。",
-      "trend_score": 0.0833
-    },
-    {
-      "source": "hn",
-      "title": "Launching S3 Wormhole",
-      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-      "time_iso": "2026-12-03T06:15:08+09:00",
-      "excerpt": "122 points ・ 33 comments",
-      "trend_score": 0.2667
-    },
-    {
-      "source": "hn",
-      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "time_iso": "2026-12-03T06:04:24+09:00",
-      "excerpt": "89 points ・ 61 comments",
-      "trend_score": 0.3333
+      "excerpt": "858 points ・ 427 comments",
+      "trend_score": 0.2
     },
     {
       "source": "pk",
@@ -360,14 +368,6 @@
       "time_iso": "2026-12-02T05:36:35+09:00",
       "excerpt": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共...",
       "trend_score": 0.5
-    },
-    {
-      "source": "hn",
-      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
-      "time_iso": "2026-12-01T19:17:41+09:00",
-      "excerpt": "117 points ・ 35 comments",
-      "trend_score": 0.2
     },
     {
       "source": "pk",
