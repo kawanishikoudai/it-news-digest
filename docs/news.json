@@ -1,13 +1,213 @@
 {
-  "generated_at": "2026-12-04T19:51:38.736395+09:00",
+  "generated_at": "2026-12-05T12:12:34.480969+09:00",
   "items": [
+    {
+      "source": "hn",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "time_iso": "2026-12-05T10:56:13+09:00",
+      "excerpt": "74 points ・ 16 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "hn",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "url": "https://tinybrowser.ericc.ch/",
+      "time_iso": "2026-12-05T10:48:41+09:00",
+      "excerpt": "31 points ・ 28 comments",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "tc",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "time_iso": "2026-12-05T10:29:08+09:00",
+      "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "time_iso": "2026-12-05T10:08:51+09:00",
+      "excerpt": "64 points ・ 15 comments",
+      "trend_score": 0.8667
+    },
+    {
+      "source": "hn",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "time_iso": "2026-12-05T09:32:42+09:00",
+      "excerpt": "230 points ・ 91 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "itm",
+      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+      "time_iso": "2026-12-05T09:29:59+09:00",
+      "excerpt": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。",
+      "trend_score": 1.0
+    },
+    {
+      "source": "tc",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "time_iso": "2026-12-05T09:14:47+09:00",
+      "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be impro",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "time_iso": "2026-12-05T07:28:51+09:00",
+      "excerpt": "144 points ・ 54 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "tc",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "time_iso": "2026-12-05T07:22:13+09:00",
+      "excerpt": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "tc",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "time_iso": "2026-12-05T07:07:35+09:00",
+      "excerpt": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "trend_score": 0.75
+    },
+    {
+      "source": "hn",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "time_iso": "2026-12-05T07:01:24+09:00",
+      "excerpt": "89 points ・ 16 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "tc",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "time_iso": "2026-12-05T06:02:42+09:00",
+      "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "tc",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "time_iso": "2026-12-05T05:51:06+09:00",
+      "excerpt": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "hn",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "time_iso": "2026-12-05T04:32:35+09:00",
+      "excerpt": "149 points ・ 70 comments",
+      "trend_score": 0.2
+    },
+    {
+      "source": "tc",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "time_iso": "2026-12-05T03:52:15+09:00",
+      "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "trend_score": 0.5
+    },
+    {
+      "source": "hn",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "time_iso": "2026-12-05T03:12:51+09:00",
+      "excerpt": "186 points ・ 112 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "hn",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "time_iso": "2026-12-05T03:03:19+09:00",
+      "excerpt": "319 points ・ 180 comments",
+      "trend_score": 0.5333
+    },
+    {
+      "source": "hn",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "time_iso": "2026-12-05T02:56:12+09:00",
+      "excerpt": "219 points ・ 66 comments",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "hn",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "time_iso": "2026-12-05T02:48:54+09:00",
+      "excerpt": "389 points ・ 293 comments",
+      "trend_score": 0.4
+    },
+    {
+      "source": "hn",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "time_iso": "2026-12-05T01:00:11+09:00",
+      "excerpt": "795 points ・ 562 comments",
+      "trend_score": 0.8
+    },
+    {
+      "source": "hn",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "time_iso": "2026-12-05T00:44:29+09:00",
+      "excerpt": "433 points ・ 158 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "tc",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "time_iso": "2026-12-04T23:29:53+09:00",
+      "excerpt": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "tc",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "time_iso": "2026-12-04T23:14:01+09:00",
+      "excerpt": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups ",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "tc",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "time_iso": "2026-12-04T22:00:00+09:00",
+      "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "trend_score": 0.25
+    },
+    {
+      "source": "itm",
+      "title": "ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+      "time_iso": "2026-12-04T20:17:16+09:00",
+      "excerpt": "ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。",
+      "trend_score": 0.9167
+    },
     {
       "source": "itm",
       "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
       "time_iso": "2026-12-04T18:48:16+09:00",
       "excerpt": "楽天証券は12月4日、顧客情報の漏えいに関する第3報で、預り資産に被害が出た場合に補償を検討するとした。一律の見舞金を支払うかどうかは、現時点で決まっていないという。",
-      "trend_score": 1.0
+      "trend_score": 0.8333
     },
     {
       "source": "itm",
@@ -15,15 +215,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
       "time_iso": "2026-12-04T18:41:36+09:00",
       "excerpt": "公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館する。",
-      "trend_score": 0.9167
-    },
-    {
-      "source": "hn",
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "time_iso": "2026-12-04T18:34:13+09:00",
-      "excerpt": "27 points ・ 6 comments",
-      "trend_score": 0.8667
+      "trend_score": 0.75
     },
     {
       "source": "itm",
@@ -31,39 +223,23 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
       "time_iso": "2026-12-04T18:19:48+09:00",
       "excerpt": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "hn",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "time_iso": "2026-12-04T18:15:31+09:00",
-      "excerpt": "80 points ・ 20 comments",
-      "trend_score": 1.0
+      "trend_score": 0.6667
     },
     {
       "source": "tc",
       "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
       "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "time_iso": "2026-12-04T17:50:43+09:00",
-      "excerpt": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "time_iso": "2026-12-04T16:29:18+09:00",
-      "excerpt": "63 points ・ 27 comments",
-      "trend_score": 0.7333
+      "excerpt": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of r",
+      "trend_score": 0.1667
     },
     {
       "source": "hn",
       "title": "Intellectual Debt After Generative AI",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "time_iso": "2026-12-04T16:24:44+09:00",
-      "excerpt": "172 points ・ 151 comments",
-      "trend_score": 0.6
+      "excerpt": "500 points ・ 349 comments",
+      "trend_score": 0.1333
     },
     {
       "source": "itm",
@@ -71,15 +247,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
       "time_iso": "2026-12-04T15:59:52+09:00",
       "excerpt": "NTTデータは12月4日、京都銀行の顧客情報が漏えいしたローン申し込みシステムについて、京都銀行を含む8つの金融機関でサービスが止まっているとITmedia NEWSの取材に回答した。10月と11月に起きた別の不正アクセスとの関連はないという。",
-      "trend_score": 0.75
-    },
-    {
-      "source": "hn",
-      "title": "Future of Software Is Open Source",
-      "url": "https://bexx.io/post/future-of-software-is-open-source/",
-      "time_iso": "2026-12-04T15:34:56+09:00",
-      "excerpt": "97 points ・ 65 comments",
-      "trend_score": 0.6667
+      "trend_score": 0.5833
     },
     {
       "source": "itm",
@@ -87,15 +255,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
       "time_iso": "2026-12-04T14:51:49+09:00",
       "excerpt": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "hn",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "time_iso": "2026-12-04T14:16:56+09:00",
-      "excerpt": "261 points ・ 142 comments",
-      "trend_score": 0.9333
+      "trend_score": 0.5
     },
     {
       "source": "itm",
@@ -103,7 +263,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
       "time_iso": "2026-12-04T14:08:28+09:00",
       "excerpt": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。",
-      "trend_score": 0.5833
+      "trend_score": 0.4167
     },
     {
       "source": "itm",
@@ -111,15 +271,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
       "time_iso": "2026-12-04T14:03:01+09:00",
       "excerpt": "スマートフォンのマイナンバーカードを使って本人確認できる仕組み「Digital Credentials API」（DC API）を、フリマアプリ「メルカリ」のWeb版に導入した。",
-      "trend_score": 0.5
-    },
-    {
-      "source": "hn",
-      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "time_iso": "2026-12-04T13:17:06+09:00",
-      "excerpt": "98 points ・ 3 comments",
-      "trend_score": 0.5333
+      "trend_score": 0.3333
     },
     {
       "source": "itm",
@@ -127,7 +279,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
       "time_iso": "2026-12-04T12:15:30+09:00",
       "excerpt": "人工知能（AI）が悪用される懸念を背景に、米政府と米IT大手がそれぞれ、官民のサイバーセキュリティ強化を前倒しで進めるよう促す「勧告」を出した。",
-      "trend_score": 0.4167
+      "trend_score": 0.25
     },
     {
       "source": "itm",
@@ -135,7 +287,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
       "time_iso": "2026-12-04T11:59:47+09:00",
       "excerpt": "12月4日?6日上映分の新規チケット販売を停止。4日は「VIVANT」の公開日だが、109シネマズでのこの週末の当日券購入の可能性は封じられた。",
-      "trend_score": 0.3333
+      "trend_score": 0.1667
     },
     {
       "source": "itm",
@@ -143,39 +295,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
       "time_iso": "2026-12-04T11:38:47+09:00",
       "excerpt": "富岳の運用は11月14日から停止中。「AIを活用した最先端のセキュリティ対策」などを講じた上で、再開を判断するとしている。",
-      "trend_score": 0.25
-    },
-    {
-      "source": "hn",
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "time_iso": "2026-12-04T11:12:12+09:00",
-      "excerpt": "731 points ・ 165 comments",
-      "trend_score": 0.2667
-    },
-    {
-      "source": "itm",
-      "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
-      "time_iso": "2026-12-04T10:47:40+09:00",
-      "excerpt": "OpenAIは、AIモデルのアライメント評価手法を解説するブログを公開した。既知リスクの定型テスト、学習・運用時の行動監視、AIエージェントによる敵対的監査の3手法を組み合わせているという。高性能化に伴いAIがテストを見抜く割合が高まっており、評価手法の改善に注力する方針だ。",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "itm",
-      "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
-      "time_iso": "2026-12-04T10:41:06+09:00",
-      "excerpt": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。",
       "trend_score": 0.0833
-    },
-    {
-      "source": "hn",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "time_iso": "2026-12-04T09:55:48+09:00",
-      "excerpt": "611 points ・ 295 comments",
-      "trend_score": 0.8
     },
     {
       "source": "tc",
@@ -183,127 +303,7 @@
       "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
       "time_iso": "2026-12-04T09:38:56+09:00",
       "excerpt": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before th",
-      "trend_score": 0.9167
-    },
-    {
-      "source": "tc",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "time_iso": "2026-12-04T09:35:52+09:00",
-      "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affai",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "tc",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "time_iso": "2026-12-04T09:14:12+09:00",
-      "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecutio",
-      "trend_score": 0.75
-    },
-    {
-      "source": "tc",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "time_iso": "2026-12-04T08:49:46+09:00",
-      "excerpt": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "tc",
-      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-      "time_iso": "2026-12-04T07:46:02+09:00",
-      "excerpt": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throug",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "tc",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "time_iso": "2026-12-04T07:22:38+09:00",
-      "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "trend_score": 0.5
-    },
-    {
-      "source": "tc",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-      "time_iso": "2026-12-04T07:10:01+09:00",
-      "excerpt": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account a",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "tc",
-      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "time_iso": "2026-12-04T06:58:21+09:00",
-      "excerpt": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "tc",
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "time_iso": "2026-12-04T06:43:28+09:00",
-      "excerpt": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4",
-      "trend_score": 0.25
-    },
-    {
-      "source": "hn",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "time_iso": "2026-12-04T05:30:54+09:00",
-      "excerpt": "341 points ・ 72 comments",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "tc",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "time_iso": "2026-12-04T04:59:55+09:00",
-      "excerpt": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "tc",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "time_iso": "2026-12-04T04:52:11+09:00",
-      "excerpt": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
       "trend_score": 0.0833
-    },
-    {
-      "source": "hn",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "time_iso": "2026-12-04T03:29:02+09:00",
-      "excerpt": "442 points ・ 76 comments",
-      "trend_score": 0.1333
-    },
-    {
-      "source": "hn",
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "time_iso": "2026-12-04T02:20:53+09:00",
-      "excerpt": "885 points ・ 302 comments",
-      "trend_score": 0.4
-    },
-    {
-      "source": "hn",
-      "title": "How far behind are open-weight models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "time_iso": "2026-12-04T01:22:57+09:00",
-      "excerpt": "679 points ・ 539 comments",
-      "trend_score": 0.4667
-    },
-    {
-      "source": "hn",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "time_iso": "2026-12-04T00:52:34+09:00",
-      "excerpt": "508 points ・ 170 comments",
-      "trend_score": 0.0667
     },
     {
       "source": "pk",
@@ -323,11 +323,11 @@
     },
     {
       "source": "hn",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "time_iso": "2026-12-03T21:26:38+09:00",
-      "excerpt": "858 points ・ 427 comments",
-      "trend_score": 0.2
+      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "time_iso": "2026-12-03T09:58:03+09:00",
+      "excerpt": "8 points ・ 3 comments",
+      "trend_score": 0.0667
     },
     {
       "source": "pk",
