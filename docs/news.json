@@ -1,21 +1,173 @@
 {
-  "generated_at": "2026-12-05T12:12:34.480969+09:00",
+  "generated_at": "2026-12-06T11:51:27.681452+09:00",
   "items": [
     {
       "source": "hn",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "time_iso": "2026-12-05T10:56:13+09:00",
-      "excerpt": "74 points ・ 16 comments",
-      "trend_score": 0.9333
+      "title": "Show HN: Bebox – back end in a box, inside a single process",
+      "url": "https://bebox.run",
+      "time_iso": "2026-12-06T11:25:51+09:00",
+      "excerpt": "4 points ・ 0 comments",
+      "trend_score": 0.2
     },
     {
       "source": "hn",
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "url": "https://tinybrowser.ericc.ch/",
-      "time_iso": "2026-12-05T10:48:41+09:00",
-      "excerpt": "31 points ・ 28 comments",
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "time_iso": "2026-12-06T11:03:12+09:00",
+      "excerpt": "17 points ・ 3 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "hn",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "time_iso": "2026-12-06T09:37:45+09:00",
+      "excerpt": "59 points ・ 12 comments",
+      "trend_score": 0.8
+    },
+    {
+      "source": "hn",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "time_iso": "2026-12-06T09:06:28+09:00",
+      "excerpt": "128 points ・ 41 comments",
+      "trend_score": 0.8667
+    },
+    {
+      "source": "hn",
+      "title": "Secret Elliptic Curveballs",
+      "url": "https://www.netmeister.org/blog/curveballs.html",
+      "time_iso": "2026-12-06T08:29:00+09:00",
+      "excerpt": "37 points ・ 5 comments",
+      "trend_score": 0.0667
+    },
+    {
+      "source": "hn",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "time_iso": "2026-12-06T08:13:03+09:00",
+      "excerpt": "36 points ・ 7 comments",
       "trend_score": 0.6667
+    },
+    {
+      "source": "itm",
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "time_iso": "2026-12-06T07:42:25+09:00",
+      "excerpt": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "time_iso": "2026-12-06T06:31:51+09:00",
+      "excerpt": "207 points ・ 37 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "tc",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "time_iso": "2026-12-06T05:22:40+09:00",
+      "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "time_iso": "2026-12-06T04:30:07+09:00",
+      "excerpt": "136 points ・ 98 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "hn",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "time_iso": "2026-12-06T04:12:56+09:00",
+      "excerpt": "182 points ・ 30 comments",
+      "trend_score": 0.4
+    },
+    {
+      "source": "tc",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "time_iso": "2026-12-06T03:51:03+09:00",
+      "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "time_iso": "2026-12-06T02:37:21+09:00",
+      "excerpt": "235 points ・ 117 comments",
+      "trend_score": 0.1333
+    },
+    {
+      "source": "hn",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "time_iso": "2026-12-06T02:22:31+09:00",
+      "excerpt": "933 points ・ 676 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "tc",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "time_iso": "2026-12-06T02:00:00+09:00",
+      "excerpt": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "tc",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "time_iso": "2026-12-06T01:45:11+09:00",
+      "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "trend_score": 0.75
+    },
+    {
+      "source": "tc",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "time_iso": "2026-12-06T01:15:00+09:00",
+      "excerpt": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "time_iso": "2026-12-06T00:38:36+09:00",
+      "excerpt": "341 points ・ 119 comments",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "tc",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "time_iso": "2026-12-06T00:18:36+09:00",
+      "excerpt": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "hn",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "time_iso": "2026-12-05T21:51:07+09:00",
+      "excerpt": "561 points ・ 288 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "hn",
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "time_iso": "2026-12-05T19:41:53+09:00",
+      "excerpt": "1060 points ・ 445 comments",
+      "trend_score": 0.5333
     },
     {
       "source": "tc",
@@ -23,23 +175,7 @@
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "time_iso": "2026-12-05T10:29:08+09:00",
       "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-      "time_iso": "2026-12-05T10:08:51+09:00",
-      "excerpt": "64 points ・ 15 comments",
-      "trend_score": 0.8667
-    },
-    {
-      "source": "hn",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "time_iso": "2026-12-05T09:32:42+09:00",
-      "excerpt": "230 points ・ 91 comments",
-      "trend_score": 1.0
+      "trend_score": 0.5
     },
     {
       "source": "itm",
@@ -47,7 +183,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
       "time_iso": "2026-12-05T09:29:59+09:00",
       "excerpt": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。",
-      "trend_score": 1.0
+      "trend_score": 0.9167
     },
     {
       "source": "tc",
@@ -55,15 +191,7 @@
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "time_iso": "2026-12-05T09:14:47+09:00",
       "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be impro",
-      "trend_score": 0.9167
-    },
-    {
-      "source": "hn",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "time_iso": "2026-12-05T07:28:51+09:00",
-      "excerpt": "144 points ・ 54 comments",
-      "trend_score": 0.7333
+      "trend_score": 0.4167
     },
     {
       "source": "tc",
@@ -71,7 +199,7 @@
       "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
       "time_iso": "2026-12-05T07:22:13+09:00",
       "excerpt": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "trend_score": 0.8333
+      "trend_score": 0.3333
     },
     {
       "source": "tc",
@@ -79,15 +207,7 @@
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "time_iso": "2026-12-05T07:07:35+09:00",
       "excerpt": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-      "trend_score": 0.75
-    },
-    {
-      "source": "hn",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "time_iso": "2026-12-05T07:01:24+09:00",
-      "excerpt": "89 points ・ 16 comments",
-      "trend_score": 0.6
+      "trend_score": 0.25
     },
     {
       "source": "tc",
@@ -95,7 +215,7 @@
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "time_iso": "2026-12-05T06:02:42+09:00",
       "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "trend_score": 0.6667
+      "trend_score": 0.1667
     },
     {
       "source": "tc",
@@ -103,95 +223,15 @@
       "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
       "time_iso": "2026-12-05T05:51:06+09:00",
       "excerpt": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-      "trend_score": 0.5833
+      "trend_score": 0.0833
     },
     {
       "source": "hn",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "time_iso": "2026-12-05T04:32:35+09:00",
-      "excerpt": "149 points ・ 70 comments",
-      "trend_score": 0.2
-    },
-    {
-      "source": "tc",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "time_iso": "2026-12-05T03:52:15+09:00",
-      "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "trend_score": 0.5
-    },
-    {
-      "source": "hn",
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "time_iso": "2026-12-05T03:12:51+09:00",
-      "excerpt": "186 points ・ 112 comments",
-      "trend_score": 0.2667
-    },
-    {
-      "source": "hn",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "time_iso": "2026-12-05T03:03:19+09:00",
-      "excerpt": "319 points ・ 180 comments",
-      "trend_score": 0.5333
-    },
-    {
-      "source": "hn",
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "time_iso": "2026-12-05T02:56:12+09:00",
-      "excerpt": "219 points ・ 66 comments",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "hn",
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "url": "https://blesswrong.com",
-      "time_iso": "2026-12-05T02:48:54+09:00",
-      "excerpt": "389 points ・ 293 comments",
-      "trend_score": 0.4
-    },
-    {
-      "source": "hn",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "time_iso": "2026-12-05T01:00:11+09:00",
-      "excerpt": "795 points ・ 562 comments",
-      "trend_score": 0.8
-    },
-    {
-      "source": "hn",
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "url": "https://cleanyour.tv",
-      "time_iso": "2026-12-05T00:44:29+09:00",
-      "excerpt": "433 points ・ 158 comments",
-      "trend_score": 0.4667
-    },
-    {
-      "source": "tc",
-      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
-      "time_iso": "2026-12-04T23:29:53+09:00",
-      "excerpt": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "tc",
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "time_iso": "2026-12-04T23:14:01+09:00",
-      "excerpt": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups ",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "tc",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "time_iso": "2026-12-04T22:00:00+09:00",
-      "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "trend_score": 0.25
+      "title": "Owls in Towels",
+      "url": "https://owlsintowels.org/",
+      "time_iso": "2026-12-04T23:55:21+09:00",
+      "excerpt": "123 points ・ 12 comments",
+      "trend_score": 1.0
     },
     {
       "source": "itm",
@@ -199,7 +239,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
       "time_iso": "2026-12-04T20:17:16+09:00",
       "excerpt": "ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。",
-      "trend_score": 0.9167
+      "trend_score": 0.8333
     },
     {
       "source": "itm",
@@ -207,7 +247,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
       "time_iso": "2026-12-04T18:48:16+09:00",
       "excerpt": "楽天証券は12月4日、顧客情報の漏えいに関する第3報で、預り資産に被害が出た場合に補償を検討するとした。一律の見舞金を支払うかどうかは、現時点で決まっていないという。",
-      "trend_score": 0.8333
+      "trend_score": 0.75
     },
     {
       "source": "itm",
@@ -215,7 +255,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
       "time_iso": "2026-12-04T18:41:36+09:00",
       "excerpt": "公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館する。",
-      "trend_score": 0.75
+      "trend_score": 0.6667
     },
     {
       "source": "itm",
@@ -223,23 +263,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
       "time_iso": "2026-12-04T18:19:48+09:00",
       "excerpt": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "tc",
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "time_iso": "2026-12-04T17:50:43+09:00",
-      "excerpt": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of r",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "hn",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "time_iso": "2026-12-04T16:24:44+09:00",
-      "excerpt": "500 points ・ 349 comments",
-      "trend_score": 0.1333
+      "trend_score": 0.5833
     },
     {
       "source": "itm",
@@ -247,7 +271,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
       "time_iso": "2026-12-04T15:59:52+09:00",
       "excerpt": "NTTデータは12月4日、京都銀行の顧客情報が漏えいしたローン申し込みシステムについて、京都銀行を含む8つの金融機関でサービスが止まっているとITmedia NEWSの取材に回答した。10月と11月に起きた別の不正アクセスとの関連はないという。",
-      "trend_score": 0.5833
+      "trend_score": 0.5
     },
     {
       "source": "itm",
@@ -255,7 +279,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
       "time_iso": "2026-12-04T14:51:49+09:00",
       "excerpt": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。",
-      "trend_score": 0.5
+      "trend_score": 0.4167
     },
     {
       "source": "itm",
@@ -263,7 +287,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
       "time_iso": "2026-12-04T14:08:28+09:00",
       "excerpt": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。",
-      "trend_score": 0.4167
+      "trend_score": 0.3333
     },
     {
       "source": "itm",
@@ -271,7 +295,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
       "time_iso": "2026-12-04T14:03:01+09:00",
       "excerpt": "スマートフォンのマイナンバーカードを使って本人確認できる仕組み「Digital Credentials API」（DC API）を、フリマアプリ「メルカリ」のWeb版に導入した。",
-      "trend_score": 0.3333
+      "trend_score": 0.25
     },
     {
       "source": "itm",
@@ -279,7 +303,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
       "time_iso": "2026-12-04T12:15:30+09:00",
       "excerpt": "人工知能（AI）が悪用される懸念を背景に、米政府と米IT大手がそれぞれ、官民のサイバーセキュリティ強化を前倒しで進めるよう促す「勧告」を出した。",
-      "trend_score": 0.25
+      "trend_score": 0.1667
     },
     {
       "source": "itm",
@@ -287,22 +311,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
       "time_iso": "2026-12-04T11:59:47+09:00",
       "excerpt": "12月4日?6日上映分の新規チケット販売を停止。4日は「VIVANT」の公開日だが、109シネマズでのこの週末の当日券購入の可能性は封じられた。",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "itm",
-      "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる　「AIを活用した最先端の対策」後に再開へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
-      "time_iso": "2026-12-04T11:38:47+09:00",
-      "excerpt": "富岳の運用は11月14日から停止中。「AIを活用した最先端のセキュリティ対策」などを講じた上で、再開を判断するとしている。",
-      "trend_score": 0.0833
-    },
-    {
-      "source": "tc",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "time_iso": "2026-12-04T09:38:56+09:00",
-      "excerpt": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before th",
       "trend_score": 0.0833
     },
     {
@@ -320,14 +328,6 @@
       "time_iso": "2026-12-04T00:29:28+09:00",
       "excerpt": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...",
       "trend_score": 0.9167
-    },
-    {
-      "source": "hn",
-      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-      "time_iso": "2026-12-03T09:58:03+09:00",
-      "excerpt": "8 points ・ 3 comments",
-      "trend_score": 0.0667
     },
     {
       "source": "pk",
