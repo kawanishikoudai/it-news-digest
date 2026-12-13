@@ -1,45 +1,205 @@
 {
-  "generated_at": "2026-12-12T20:35:37.575469+09:00",
+  "generated_at": "2026-12-13T18:21:06.469955+09:00",
   "items": [
     {
       "source": "hn",
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-      "time_iso": "2026-12-12T19:20:18+09:00",
-      "excerpt": "12 points ・ 2 comments",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "time_iso": "2026-12-13T17:54:24+09:00",
+      "excerpt": "4 points ・ 0 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "hn",
+      "title": "Oxford Handbooks",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "time_iso": "2026-12-13T15:54:47+09:00",
+      "excerpt": "25 points ・ 8 comments",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "time_iso": "2026-12-13T14:21:47+09:00",
+      "excerpt": "119 points ・ 47 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "OriDomi – fold the DOM like paper",
+      "url": "https://oridomi.dmotz.net/",
+      "time_iso": "2026-12-13T14:05:25+09:00",
+      "excerpt": "38 points ・ 2 comments",
+      "trend_score": 0.2
+    },
+    {
+      "source": "hn",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "time_iso": "2026-12-13T13:34:55+09:00",
+      "excerpt": "86 points ・ 5 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "hn",
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "time_iso": "2026-12-13T13:16:47+09:00",
+      "excerpt": "64 points ・ 100 comments",
       "trend_score": 0.8
     },
     {
       "source": "hn",
-      "title": "One-shot fifteen minute game creation as an AI benchmark",
-      "url": "https://news.ycombinator.com/item?id=50864361",
-      "time_iso": "2026-12-12T19:19:00+09:00",
-      "excerpt": "16 points ・ 1 comments",
+      "title": "SSH-only operating system for the Macintosh SE",
+      "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "time_iso": "2026-12-13T12:11:46+09:00",
+      "excerpt": "41 points ・ 8 comments",
       "trend_score": 0.1333
     },
     {
       "source": "hn",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "time_iso": "2026-12-12T15:09:21+09:00",
-      "excerpt": "164 points ・ 46 comments",
-      "trend_score": 0.9333
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "time_iso": "2026-12-13T10:03:29+09:00",
+      "excerpt": "77 points ・ 13 comments",
+      "trend_score": 0.3333
     },
     {
       "source": "hn",
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "time_iso": "2026-12-12T14:16:54+09:00",
-      "excerpt": "144 points ・ 47 comments",
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "time_iso": "2026-12-13T09:21:40+09:00",
+      "excerpt": "185 points ・ 71 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "itm",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "time_iso": "2026-12-13T07:57:07+09:00",
+      "excerpt": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "time_iso": "2026-12-13T07:48:46+09:00",
+      "excerpt": "363 points ・ 187 comments",
       "trend_score": 0.8667
     },
     {
+      "source": "tc",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "time_iso": "2026-12-13T07:10:44+09:00",
+      "excerpt": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "trend_score": 1.0
+    },
+    {
       "source": "hn",
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "time_iso": "2026-12-12T10:09:04+09:00",
-      "excerpt": "286 points ・ 67 comments",
-      "trend_score": 0.7333
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "time_iso": "2026-12-13T06:44:48+09:00",
+      "excerpt": "510 points ・ 233 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "tc",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "time_iso": "2026-12-13T05:50:56+09:00",
+      "excerpt": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "time_iso": "2026-12-13T05:19:27+09:00",
+      "excerpt": "287 points ・ 93 comments",
+      "trend_score": 0.4
+    },
+    {
+      "source": "tc",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "time_iso": "2026-12-13T05:00:00+09:00",
+      "excerpt": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "hn",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "time_iso": "2026-12-13T03:11:14+09:00",
+      "excerpt": "554 points ・ 517 comments",
+      "trend_score": 0.5333
+    },
+    {
+      "source": "tc",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "time_iso": "2026-12-13T03:06:17+09:00",
+      "excerpt": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "trend_score": 0.75
+    },
+    {
+      "source": "tc",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "time_iso": "2026-12-13T03:00:00+09:00",
+      "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the ",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "tc",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "time_iso": "2026-12-13T02:27:55+09:00",
+      "excerpt": "OpenAI reportedly missed most of its revenue targets in November.",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "hn",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "time_iso": "2026-12-13T02:02:50+09:00",
+      "excerpt": "337 points ・ 70 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "tc",
+      "title": "The best apps for tracking your reading and discovering new books",
+      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "time_iso": "2026-12-13T01:35:55+09:00",
+      "excerpt": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "trend_score": 0.5
+    },
+    {
+      "source": "tc",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "time_iso": "2026-12-13T01:12:00+09:00",
+      "excerpt": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "itm",
+      "title": "Premiereのカラーモードに込められたカラリストの矜持　プロダクト マネージャーに聞く、直感的グレーディングとは",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
+      "time_iso": "2026-12-12T23:58:14+09:00",
+      "excerpt": "映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "time_iso": "2026-12-12T23:19:14+09:00",
+      "excerpt": "387 points ・ 440 comments",
+      "trend_score": 0.0667
     },
     {
       "source": "itm",
@@ -47,7 +207,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
       "time_iso": "2026-12-12T09:26:31+09:00",
       "excerpt": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
-      "trend_score": 1.0
+      "trend_score": 0.8333
     },
     {
       "source": "tc",
@@ -55,39 +215,7 @@
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "time_iso": "2026-12-12T09:11:21+09:00",
       "excerpt": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "What's new in TensorFlow 2.22",
-      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-      "time_iso": "2026-12-12T08:26:07+09:00",
-      "excerpt": "142 points ・ 32 comments",
-      "trend_score": 0.0667
-    },
-    {
-      "source": "hn",
-      "title": "Cosmopolitan v5.0",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "time_iso": "2026-12-12T08:10:41+09:00",
-      "excerpt": "311 points ・ 72 comments",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "hn",
-      "title": "Detecting unreported random number generation in scientific papers",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "time_iso": "2026-12-12T06:40:53+09:00",
-      "excerpt": "344 points ・ 80 comments",
-      "trend_score": 0.4667
-    },
-    {
-      "source": "hn",
-      "title": "Portable Markdown – A PDF Alternative",
-      "url": "https://portablemarkdown.com",
-      "time_iso": "2026-12-12T06:32:56+09:00",
-      "excerpt": "430 points ・ 195 comments",
-      "trend_score": 0.5333
+      "trend_score": 0.3333
     },
     {
       "source": "tc",
@@ -95,23 +223,7 @@
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "time_iso": "2026-12-12T05:57:05+09:00",
       "excerpt": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "trend_score": 0.9167
-    },
-    {
-      "source": "hn",
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "time_iso": "2026-12-12T03:57:48+09:00",
-      "excerpt": "1492 points ・ 809 comments",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "time_iso": "2026-12-12T03:53:40+09:00",
-      "excerpt": "386 points ・ 74 comments",
-      "trend_score": 0.2
+      "trend_score": 0.25
     },
     {
       "source": "tc",
@@ -119,7 +231,7 @@
       "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
       "time_iso": "2026-12-12T03:35:40+09:00",
       "excerpt": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-      "trend_score": 0.8333
+      "trend_score": 0.1667
     },
     {
       "source": "tc",
@@ -127,31 +239,7 @@
       "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
       "time_iso": "2026-12-12T02:45:13+09:00",
       "excerpt": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-      "trend_score": 0.75
-    },
-    {
-      "source": "tc",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "time_iso": "2026-12-12T01:10:27+09:00",
-      "excerpt": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "tc",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "time_iso": "2026-12-12T01:05:06+09:00",
-      "excerpt": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "tc",
-      "title": "Jensen Huang had another bad day in Congress",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "time_iso": "2026-12-12T00:59:27+09:00",
-      "excerpt": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "trend_score": 0.5
+      "trend_score": 0.0833
     },
     {
       "source": "itm",
@@ -159,7 +247,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
       "time_iso": "2026-12-11T21:33:24+09:00",
       "excerpt": "楽天証券は12月11日、テスト環境への不正アクセスで顧客情報が漏えいした問題を受けて、記者会見を開いた。11月17日に第1報を公表してから3週間以上たち、会見を開くのは初めて。楠雄治社長と、常務執行役員の石井智晶氏（IT本部管掌）、由井秀和氏（経営企画本部管掌）が登壇した。",
-      "trend_score": 0.9167
+      "trend_score": 0.75
     },
     {
       "source": "itm",
@@ -167,7 +255,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
       "time_iso": "2026-12-11T19:03:36+09:00",
       "excerpt": "松井証券は12月11日、楽天証券からの12月の国内株移管額が、1?10月の単月平均の20倍に及ぶ見込みと、ITmedia NEWSの取材に対し明らかにした。",
-      "trend_score": 0.8333
+      "trend_score": 0.6667
     },
     {
       "source": "itm",
@@ -175,7 +263,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
       "time_iso": "2026-12-11T18:09:27+09:00",
       "excerpt": "米ElevenLabsによるKotoba Technologiesの買収を受け、国の生成AI開発支援事業「GENIAC」の採択事業者が海外企業に買収された場合、研究成果をどう扱うのかをNEDOに聞いた。",
-      "trend_score": 0.75
+      "trend_score": 0.5833
     },
     {
       "source": "itm",
@@ -183,31 +271,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
       "time_iso": "2026-12-11T17:28:12+09:00",
       "excerpt": "日本航空（JAL）は12月9日、機内に持ち込めるモバイルバッテリーの容量上限を、2027年1月1日搭乗分から100Wh以下に引き下げると発表した。年をまたいで旅行する場合、往路と復路で上限が変わる。",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "tc",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "time_iso": "2026-12-11T16:41:20+09:00",
-      "excerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "itm",
-      "title": "プロの色調整を“マウス向け”に作り直す　一見「スカスカ」なPremiereカラーモードの狙い　キーパーソンに聞く",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
-      "time_iso": "2026-12-11T15:29:01+09:00",
-      "excerpt": "映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "tc",
-      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-      "time_iso": "2026-12-11T15:13:00+09:00",
-      "excerpt": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or ",
-      "trend_score": 0.3333
+      "trend_score": 0.5
     },
     {
       "source": "itm",
@@ -215,7 +279,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
       "time_iso": "2026-12-11T13:06:11+09:00",
       "excerpt": "漏洩した可能性がある情報には、イラストレーター100人のメールアドレスや、「動画AC」クリエイターの本人確認書類画像3人分などが含まれているという。",
-      "trend_score": 0.5
+      "trend_score": 0.4167
     },
     {
       "source": "itm",
@@ -223,7 +287,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
       "time_iso": "2026-12-11T12:32:56+09:00",
       "excerpt": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chrome",
-      "trend_score": 0.4167
+      "trend_score": 0.3333
     },
     {
       "source": "itm",
@@ -231,7 +295,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
       "time_iso": "2026-12-11T12:00:00+09:00",
       "excerpt": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与え",
-      "trend_score": 0.3333
+      "trend_score": 0.25
     },
     {
       "source": "itm",
@@ -239,7 +303,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
       "time_iso": "2026-12-11T11:20:24+09:00",
       "excerpt": "Luupが「私は飲酒運転してません」という文言をラッピングした電動キックボードの展開を発表した。安全啓発運動の一環として、同日から年末にかけて渋谷で30台以上を展開。飲酒運転の防止につなげるという。",
-      "trend_score": 0.25
+      "trend_score": 0.1667
     },
     {
       "source": "itm",
@@ -247,71 +311,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003947/",
       "time_iso": "2026-12-11T11:20:16+09:00",
       "excerpt": "飼い猫の検査費に不満を抱いた母子が2023年9月にグーグルマップへ投稿した口コミを巡る訴訟で、大阪地裁は慰謝料計70万円に加え、投稿者特定の調査費用約60万円の全額を損害と認めた。",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "itm",
-      "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-      "time_iso": "2026-12-11T11:14:25+09:00",
-      "excerpt": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCo",
       "trend_score": 0.0833
-    },
-    {
-      "source": "tc",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "time_iso": "2026-12-11T09:55:42+09:00",
-      "excerpt": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "trend_score": 0.25
-    },
-    {
-      "source": "tc",
-      "title": "It shouldn’t be this easy to launch an online smear campaign",
-      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-      "time_iso": "2026-12-11T08:08:36+09:00",
-      "excerpt": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "tc",
-      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
-      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
-      "time_iso": "2026-12-11T07:56:36+09:00",
-      "excerpt": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
-      "trend_score": 0.0833
-    },
-    {
-      "source": "hn",
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "time_iso": "2026-12-10T23:04:33+09:00",
-      "excerpt": "275 points ・ 63 comments",
-      "trend_score": 0.6
-    },
-    {
-      "source": "hn",
-      "title": "Managing Ubuntu Desktops \"As Code\"",
-      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-      "time_iso": "2026-12-10T06:45:48+09:00",
-      "excerpt": "43 points ・ 19 comments",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "hn",
-      "title": "Continual Learning with Symbolic World Models",
-      "url": "https://neocognition.io/blog/continual-learning-is-world-modeling",
-      "time_iso": "2026-12-10T05:03:54+09:00",
-      "excerpt": "15 points ・ 1 comments",
-      "trend_score": 0.4
-    },
-    {
-      "source": "hn",
-      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
-      "time_iso": "2026-12-10T02:17:53+09:00",
-      "excerpt": "131 points ・ 127 comments",
-      "trend_score": 0.2667
     },
     {
       "source": "pk",
