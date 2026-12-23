@@ -1,141 +1,301 @@
 {
-  "generated_at": "2026-12-22T11:56:23.064594+09:00",
+  "generated_at": "2026-12-23T10:51:23.628956+09:00",
   "items": [
     {
       "source": "hn",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "time_iso": "2026-12-22T11:18:16+09:00",
-      "excerpt": "35 points ・ 8 comments",
-      "trend_score": 0.7333
-    },
-    {
-      "source": "itm",
-      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
-      "time_iso": "2026-12-22T11:14:07+09:00",
-      "excerpt": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
-      "trend_score": 1.0
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "time_iso": "2026-12-23T09:28:03+09:00",
+      "excerpt": "99 points ・ 6 comments",
+      "trend_score": 0.6667
     },
     {
       "source": "hn",
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "time_iso": "2026-12-22T11:10:43+09:00",
-      "excerpt": "115 points ・ 26 comments",
-      "trend_score": 0.9333
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "time_iso": "2026-12-23T09:08:06+09:00",
+      "excerpt": "47 points ・ 2 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "hn",
+      "title": "I love you, William Morris",
+      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "time_iso": "2026-12-23T09:06:52+09:00",
+      "excerpt": "25 points ・ 2 comments",
+      "trend_score": 0.2667
     },
     {
       "source": "itm",
-      "title": "三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
-      "time_iso": "2026-12-22T10:39:31+09:00",
-      "excerpt": "古いiOSの脆弱性を狙った端末乗っ取り事案をめぐっては、三井住友銀行が21日、対策として銀行アプリのサポート対象をiOS 15.2以上からiOS 18以上に引き上げると発表した。",
+      "title": "ユナイテッドアローズ、約542万人の個人情報漏えい　クレカ情報の一部も　EC管理・分析システムに不正アクセス",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+      "time_iso": "2026-12-23T08:42:04+09:00",
+      "excerpt": "第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出したという。",
+      "trend_score": 1.0
+    },
+    {
+      "source": "itm",
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "time_iso": "2026-12-23T08:39:45+09:00",
+      "excerpt": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
       "trend_score": 0.9167
     },
     {
       "source": "itm",
-      "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
-      "time_iso": "2026-12-22T10:31:26+09:00",
-      "excerpt": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。",
+      "title": "”こっそり持ち込みAI”のリスク　漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
+      "time_iso": "2026-12-23T08:00:00+09:00",
+      "excerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
       "trend_score": 0.8333
     },
     {
       "source": "itm",
-      "title": "会社で使っていいAI、ダメなAI　漫画「1週間後に生成AIで恥をかく新入社員」【残り6日】",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004264/",
-      "time_iso": "2026-12-22T10:08:29+09:00",
-      "excerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "title": "NHK ONEに不正アクセス、個人情報1871件流出　パスワードが不正に再設定される",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
+      "time_iso": "2026-12-23T07:58:03+09:00",
+      "excerpt": "1937件のアカウントでパスワードが不正に再設定され、これに伴い1871件のNHK ONEアカウントからメールアドレスなどの個人情報が流出したという。",
       "trend_score": 0.75
     },
     {
-      "source": "itm",
-      "title": "延期とサービス停止を経て、ようやく始動　ドコモ・バイクシェア改め「NOLL」が新料金と新型車両を急いだワケ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004161/",
-      "time_iso": "2026-12-22T10:00:00+09:00",
-      "excerpt": "ドコモ・バイクシェアが「NOLL」として再出発しました。3月の発表から延期を重ね、8月には全国規模のサービス停止も起きた中で、同社はなぜ新料金と新型車両の導入を急いだのか。課金単位の短縮と月額会員の回数上限は、通勤で使うユーザーに何をもたらすのか。新料金の最低単位「10分」で実際にどこまで行けるのか、広島で新型車両に乗",
-      "trend_score": 0.6667
+      "source": "hn",
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "url": "https://tellviolet.com/",
+      "time_iso": "2026-12-23T07:48:24+09:00",
+      "excerpt": "74 points ・ 32 comments",
+      "trend_score": 0.4
     },
     {
       "source": "hn",
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "url": "https://mesmer.tools/free-tools/tts-generator",
-      "time_iso": "2026-12-22T09:48:53+09:00",
-      "excerpt": "23 points ・ 11 comments",
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "time_iso": "2026-12-23T07:40:46+09:00",
+      "excerpt": "47 points ・ 10 comments",
+      "trend_score": 0.1333
+    },
+    {
+      "source": "hn",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "time_iso": "2026-12-23T07:02:33+09:00",
+      "excerpt": "145 points ・ 37 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "itm",
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "time_iso": "2026-12-23T07:01:37+09:00",
+      "excerpt": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "tc",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "time_iso": "2026-12-23T06:13:30+09:00",
+      "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "trend_score": 1.0
+    },
+    {
+      "source": "tc",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "time_iso": "2026-12-23T05:43:51+09:00",
+      "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "time_iso": "2026-12-23T05:37:35+09:00",
+      "excerpt": "317 points ・ 164 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "hn",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "time_iso": "2026-12-23T05:33:31+09:00",
+      "excerpt": "337 points ・ 155 comments",
+      "trend_score": 0.8
+    },
+    {
+      "source": "tc",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "time_iso": "2026-12-23T05:30:12+09:00",
+      "excerpt": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "hn",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "time_iso": "2026-12-23T04:47:35+09:00",
+      "excerpt": "248 points ・ 95 comments",
       "trend_score": 0.3333
     },
     {
       "source": "hn",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "time_iso": "2026-12-22T09:09:39+09:00",
-      "excerpt": "124 points ・ 28 comments",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "time_iso": "2026-12-23T04:46:26+09:00",
+      "excerpt": "1006 points ・ 568 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "tc",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "time_iso": "2026-12-23T02:21:13+09:00",
+      "excerpt": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+      "trend_score": 0.75
+    },
+    {
+      "source": "tc",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "time_iso": "2026-12-23T01:41:50+09:00",
+      "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
       "trend_score": 0.6667
     },
     {
-      "source": "itm",
-      "title": "人を雇う代わりに“知能”を買う時代へ　AIがもたらす「ノウハウの商品化」は日本企業の追い風になるか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000003975/",
-      "time_iso": "2026-12-22T09:00:00+09:00",
-      "excerpt": "人を雇い、設備やソフトウェアを買う。企業はそうやって仕事を動かしてきた。だがAIエージェントが「働く」ようになり、その前提が揺らぎ始めている。人件費の次に、企業は何を買うのか。そして自社のどんな知識が、他社にとっての商品になるのか。生成AIブームの先に見えてきた「AIトークン経済社会」の輪郭を、企業の支出と売上の両面か",
+      "source": "tc",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "time_iso": "2026-12-23T01:36:21+09:00",
+      "excerpt": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults",
       "trend_score": 0.5833
     },
     {
       "source": "hn",
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "time_iso": "2026-12-22T08:59:00+09:00",
-      "excerpt": "150 points ・ 35 comments",
-      "trend_score": 0.2
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "time_iso": "2026-12-23T01:16:01+09:00",
+      "excerpt": "475 points ・ 56 comments",
+      "trend_score": 0.9333
     },
     {
-      "source": "itm",
-      "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
-      "time_iso": "2026-12-22T08:50:14+09:00",
-      "excerpt": "OpenAIは、一般公開前の最先端AIモデルを企業や研究機関に先行提供し共同開発する新プログラム「OpenAI Voyager」を発表した。第1弾として、同社内で既に活用している新モデル「GPT-Ada」を提供し、GitHub Copilotでも一部法人向けに非公開プレビューを開始。AMDやShopify、マツダなどの",
+      "source": "hn",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "time_iso": "2026-12-23T00:58:09+09:00",
+      "excerpt": "1298 points ・ 261 comments",
+      "trend_score": 0.8667
+    },
+    {
+      "source": "tc",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "time_iso": "2026-12-23T00:45:15+09:00",
+      "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
       "trend_score": 0.5
     },
     {
-      "source": "itm",
-      "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
-      "time_iso": "2026-12-22T08:48:55+09:00",
-      "excerpt": "OpenAIは、「OpenAI Voyager」第1弾の新AIモデル「GPT-Ada」を発表した。半導体設計やソフト開発、ロボット制御、3Dゲーム制作、物理学研究などで高い性能を示し、複数分野で「GPT-6.3 Astra」を上回る。現時点では一般公開せず、審査を通過した企業や研究機関に限定提供する。",
+      "source": "pk",
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+      "time_iso": "2026-12-23T00:27:01+09:00",
+      "excerpt": "Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイ...",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "Ask HN: Best book you read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "time_iso": "2026-12-23T00:24:53+09:00",
+      "excerpt": "215 points ・ 339 comments",
+      "trend_score": 0.0667
+    },
+    {
+      "source": "tc",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "time_iso": "2026-12-23T00:00:00+09:00",
+      "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long",
       "trend_score": 0.4167
     },
     {
       "source": "hn",
-      "title": "Apple Container (2025)",
-      "url": "https://github.com/apple/container",
-      "time_iso": "2026-12-22T08:42:42+09:00",
-      "excerpt": "133 points ・ 21 comments",
-      "trend_score": 0.5333
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "time_iso": "2026-12-22T22:38:26+09:00",
+      "excerpt": "757 points ・ 634 comments",
+      "trend_score": 0.2
     },
     {
-      "source": "hn",
-      "title": "Opus 5.6 can't write a tokenizer",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "time_iso": "2026-12-22T08:34:20+09:00",
-      "excerpt": "948 points ・ 311 comments",
-      "trend_score": 1.0
-    },
-    {
-      "source": "itm",
-      "title": "ファンケルのECサイトにまた不正アクセス　67万人の個人情報閲覧される",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004266/",
-      "time_iso": "2026-12-22T07:51:03+09:00",
-      "excerpt": "10月にも不正アクセスによる大規模な会員情報漏えいがあったが、今回も前回も、不正アクセスを受けた経路など詳細は開示していない。",
+      "source": "tc",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "time_iso": "2026-12-22T22:33:18+09:00",
+      "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
       "trend_score": 0.3333
     },
     {
       "source": "itm",
-      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
-      "time_iso": "2026-12-22T07:16:42+09:00",
-      "excerpt": "Anthropicは、「Claude Opus 5.6」と「Sonnet 5.6」を公開した。API価格は据え置きつつ性能を高め、無料プランでもSonnet 5.6を使える。「Claude 3D Builds」β版や改定版「Constitution」も発表し、年末年始は有料プランの利用枠を実質2倍にする。",
+      "title": "メルカリの出品を「Muse」へお願いできるように　  価格変更も20％以内ならお任せ可能",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
+      "time_iso": "2026-12-22T20:26:14+09:00",
+      "excerpt": "メルカリは、米MetaのAIエージェント「Muse」から商品の出品や管理ができるようになったと発表した。AIとの会話を通じて出品内容の下書き作成から実際の出品、価格や商品情報の変更まで行える。",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "itm",
+      "title": "AIに買い物を頼む人、何を買っている？　最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+      "time_iso": "2026-12-22T19:02:39+09:00",
+      "excerpt": "スマートバンクは12月22日、AIエージェント専用プリペイドカードの提供を通じて見えた、AIによる決済の課題を発表した。店側がAIの決済をbotと判定して断るケースや、どのAIが払ったのかを明細で区別できない問題があるという。",
+      "trend_score": 0.5
+    },
+    {
+      "source": "itm",
+      "title": "NTT、次世代暗号への移行を支援　高性能AIでセキュリティーに懸念広がる",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004299/",
+      "time_iso": "2026-12-22T17:20:19+09:00",
+      "excerpt": "NTTは12月21日、複数の暗号技術を組み合わせて安全性を高める方針を示し、金融向けに提供してきた次世代暗号への移行支援サービスを公共機関や重要インフラ、製造業などにも展開すると発表した。",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "itm",
+      "title": "「e-Tax」26日に一時停止　セコムトラストのサーバ証明書更新　失効ギリギリで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
+      "time_iso": "2026-12-22T15:41:02+09:00",
+      "excerpt": "26日（協定世界時、日本時間27日午前9時）は失効の最終期限。e-Taxは滑り込みでの更新となる。",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "itm",
+      "title": "PayPay、推奨iOSを「16以上」から「18以上の最新版」に引き上げ　安全対策で",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004288/",
+      "time_iso": "2026-12-22T13:36:40+09:00",
+      "excerpt": "古いiOSをめぐっては、脆弱性を狙った端末乗っ取りが問題になっており、金融関連サービスで更新を促す動きが広がっている。",
       "trend_score": 0.25
+    },
+    {
+      "source": "itm",
+      "title": "マイナポータルに不正アクセス　自治体への電子申請など一部停止　デジタル相が明らかに",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
+      "time_iso": "2026-12-22T13:21:24+09:00",
+      "excerpt": "古川俊治デジタル大臣は12月22日、マイナポータル関連システムへの不正アクセスを明らかにした。19日から引っ越しなどの電子申請ができない状態が続いており、デジタル庁は個人情報への影響などを調査している。",
+      "trend_score": 0.1667
+    },
+    {
+      "source": "itm",
+      "title": "“顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
+      "time_iso": "2026-12-22T12:53:48+09:00",
+      "excerpt": "2度にわたり不正アクセス受け、ユーザー情報が閲覧したか流出した。",
+      "trend_score": 0.0833
+    },
+    {
+      "source": "hn",
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "time_iso": "2026-12-22T07:11:36+09:00",
+      "excerpt": "291 points ・ 72 comments",
+      "trend_score": 0.5333
     },
     {
       "source": "tc",
@@ -143,7 +303,7 @@
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "time_iso": "2026-12-22T06:55:48+09:00",
       "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of thei",
-      "trend_score": 1.0
+      "trend_score": 0.25
     },
     {
       "source": "tc",
@@ -151,7 +311,7 @@
       "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
       "time_iso": "2026-12-22T06:46:02+09:00",
       "excerpt": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-      "trend_score": 0.9167
+      "trend_score": 0.1667
     },
     {
       "source": "tc",
@@ -159,135 +319,7 @@
       "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
       "time_iso": "2026-12-22T06:41:00+09:00",
       "excerpt": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "tc",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "time_iso": "2026-12-22T06:35:40+09:00",
-      "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "trend_score": 0.75
-    },
-    {
-      "source": "tc",
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "time_iso": "2026-12-22T06:31:09+09:00",
-      "excerpt": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in m",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "hn",
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "url": "https://support.apple.com/en-us/150285",
-      "time_iso": "2026-12-22T05:56:46+09:00",
-      "excerpt": "117 points ・ 68 comments",
-      "trend_score": 0.2667
-    },
-    {
-      "source": "hn",
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "url": "https://www.jonat.li/writing/share-your-traces",
-      "time_iso": "2026-12-22T05:45:25+09:00",
-      "excerpt": "690 points ・ 147 comments",
-      "trend_score": 0.8
-    },
-    {
-      "source": "tc",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "time_iso": "2026-12-22T05:14:47+09:00",
-      "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "hn",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "time_iso": "2026-12-22T04:52:37+09:00",
-      "excerpt": "490 points ・ 53 comments",
-      "trend_score": 0.6
-    },
-    {
-      "source": "hn",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "time_iso": "2026-12-22T04:36:02+09:00",
-      "excerpt": "1016 points ・ 1178 comments",
-      "trend_score": 0.8667
-    },
-    {
-      "source": "tc",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "time_iso": "2026-12-22T04:30:00+09:00",
-      "excerpt": "Pricing will remain the same for both models.",
-      "trend_score": 0.5
-    },
-    {
-      "source": "tc",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "time_iso": "2026-12-22T03:13:37+09:00",
-      "excerpt": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "tc",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "time_iso": "2026-12-22T03:05:35+09:00",
-      "excerpt": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "hn",
-      "title": "Google Antigravity on Android and iOS",
-      "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "time_iso": "2026-12-22T02:48:14+09:00",
-      "excerpt": "389 points ・ 140 comments",
-      "trend_score": 0.4
-    },
-    {
-      "source": "tc",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "time_iso": "2026-12-22T02:42:29+09:00",
-      "excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "trend_score": 0.25
-    },
-    {
-      "source": "hn",
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "time_iso": "2026-12-22T02:05:56+09:00",
-      "excerpt": "720 points ・ 209 comments",
-      "trend_score": 0.4667
-    },
-    {
-      "source": "tc",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "time_iso": "2026-12-22T02:00:00+09:00",
-      "excerpt": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "tc",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "time_iso": "2026-12-22T01:42:11+09:00",
-      "excerpt": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness ",
       "trend_score": 0.0833
-    },
-    {
-      "source": "hn",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "time_iso": "2026-12-22T00:50:02+09:00",
-      "excerpt": "281 points ・ 87 comments",
-      "trend_score": 0.0667
     },
     {
       "source": "pk",
@@ -295,31 +327,7 @@
       "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
       "time_iso": "2026-12-22T00:05:17+09:00",
       "excerpt": "JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 years of building IDEs, we’re redefining them – b...",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "time_iso": "2026-12-21T22:58:01+09:00",
-      "excerpt": "557 points ・ 399 comments",
-      "trend_score": 0.1333
-    },
-    {
-      "source": "itm",
-      "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか　振込先の口座番号やキャッシュカードの暗証番号も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
-      "time_iso": "2026-12-21T20:40:51+09:00",
-      "excerpt": "三井住友信託銀行は、関連システムへの不正アクセスにより、最大約377万件の顧客情報が漏えいした可能性があると発表した。対象には振込先口座番号やキャッシュカードの暗証番号850件も含まれる。",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "itm",
-      "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止　顧客データへの影響を調査中",
-      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
-      "time_iso": "2026-12-21T19:43:53+09:00",
-      "excerpt": "AI文字起こしツール「Notta」がサイバー攻撃を受け、サービスを停止している。Web版やスマートフォンアプリなどが利用できない状況が続いており、1?2日以内の再開を目指す。顧客データへの影響も調査中だ。",
-      "trend_score": 0.0833
+      "trend_score": 0.9167
     },
     {
       "source": "pk",
@@ -327,7 +335,7 @@
       "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
       "time_iso": "2026-12-21T11:30:23+09:00",
       "excerpt": "Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリースされたBun 1.5でJavaScript/TypeScriptをマシンコードに変換するAOTコンパイラ（事前コンパイラ...",
-      "trend_score": 0.9167
+      "trend_score": 0.8333
     },
     {
       "source": "pk",
@@ -335,7 +343,7 @@
       "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
       "time_iso": "2026-12-21T00:34:00+09:00",
       "excerpt": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...",
-      "trend_score": 0.8333
+      "trend_score": 0.75
     },
     {
       "source": "pk",
@@ -343,7 +351,7 @@
       "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
       "time_iso": "2026-12-21T00:29:42+09:00",
       "excerpt": "経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営者らへの案内を発表しました。 ここ最近、GMOインターネット...",
-      "trend_score": 0.75
+      "trend_score": 0.6667
     },
     {
       "source": "pk",
@@ -351,7 +359,7 @@
       "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
       "time_iso": "2026-12-18T00:14:45+09:00",
       "excerpt": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Website...",
-      "trend_score": 0.6667
+      "trend_score": 0.5833
     },
     {
       "source": "pk",
@@ -359,7 +367,7 @@
       "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
       "time_iso": "2026-12-17T00:28:18+09:00",
       "excerpt": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A...",
-      "trend_score": 0.5833
+      "trend_score": 0.5
     },
     {
       "source": "pk",
@@ -367,7 +375,7 @@
       "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
       "time_iso": "2026-12-17T00:26:27+09:00",
       "excerpt": "IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi...",
-      "trend_score": 0.5
+      "trend_score": 0.4167
     },
     {
       "source": "pk",
@@ -375,7 +383,7 @@
       "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
       "time_iso": "2026-12-16T00:09:37+09:00",
       "excerpt": "オープンなCPUアーキテクチャ「RISC-V」（リスクファイブ）の仕様策定と普及推進のための団体「RISC-V International」は、RISC-Vの命令セットアーキテクチャがISO/IEC国際標準として正式に承認されたことを明らか...",
-      "trend_score": 0.4167
+      "trend_score": 0.3333
     },
     {
       "source": "pk",
@@ -383,7 +391,7 @@
       "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
       "time_iso": "2026-12-16T00:08:15+09:00",
       "excerpt": "調査会社のアイ・ティ・アールは、日本国内のソフトウェアおよびクラウドサービス市場に関する予測を発表しました。 発表によると、日本国内のソフトウェアおよびクラウドサービスの市場規模は2024年時点で3兆6868億円。2026年が約4兆7700...",
-      "trend_score": 0.3333
+      "trend_score": 0.25
     },
     {
       "source": "pk",
@@ -391,7 +399,7 @@
       "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
       "time_iso": "2026-12-15T00:32:13+09:00",
       "excerpt": "AWSとMicrosoft Azure、Google Cloudはそれぞれ、NATO（北大西洋条約機構）の制限付き機密情報を扱う承認を得たと相次いで発表しました。 AWSは今年（2026年）9月にこの承認を取得しており、Microsoft ...",
-      "trend_score": 0.25
+      "trend_score": 0.1667
     },
     {
       "source": "pk",
@@ -399,14 +407,6 @@
       "url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
       "time_iso": "2026-12-15T00:29:38+09:00",
       "excerpt": "11月中旬にリリースされたGoogle ChromeとMicrosoft Edge（およびChromium派生の主要なWebブラウザ）には、WebサイトやWebアプリケーションをボタンひとつで単体アプリとしてインストール可能にする「Web ...",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "pk",
-      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
-      "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
-      "time_iso": "2026-12-14T00:16:27+09:00",
-      "excerpt": "IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある活動が発見されたこと、そしてTerraformをクラウドサー...",
       "trend_score": 0.0833
     }
   ],
