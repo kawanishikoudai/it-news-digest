@@ -1,53 +1,237 @@
 {
-  "generated_at": "2026-12-25T10:58:07.681131+09:00",
+  "generated_at": "2026-12-26T10:54:40.082786+09:00",
   "items": [
     {
+      "source": "hn",
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "time_iso": "2026-12-26T09:37:41+09:00",
+      "excerpt": "14 points ・ 3 comments",
+      "trend_score": 0.8
+    },
+    {
       "source": "itm",
-      "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-      "time_iso": "2026-12-25T10:04:20+09:00",
-      "excerpt": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+      "title": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+      "time_iso": "2026-12-26T09:30:00+09:00",
+      "excerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
       "trend_score": 1.0
     },
     {
-      "source": "itm",
-      "title": "オランダ裁判所、MetaのAIグラスの販売を禁止　プライバシー侵害とGDPR違反で",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
-      "time_iso": "2026-12-25T09:35:14+09:00",
-      "excerpt": "オランダのアムステルダム地方裁判所は、プライバシー侵害やGDPR違反を理由に、米MetaのAIグラスの販売禁止と法的根拠のないデータ処理停止を命じる仮処分を下した。通常の眼鏡と見分けにくい設計やLEDの視認性の低さが盗撮を容易にすると判断した。同社は控訴する方針だ。",
+      "source": "hn",
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "time_iso": "2026-12-26T09:25:10+09:00",
+      "excerpt": "44 points ・ 32 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "tc",
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "time_iso": "2026-12-26T08:45:00+09:00",
+      "excerpt": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "trend_score": 1.0
+    },
+    {
+      "source": "tc",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "time_iso": "2026-12-26T08:25:29+09:00",
+      "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could res",
       "trend_score": 0.9167
     },
     {
-      "source": "itm",
-      "title": "不正取引被害の「お名前.com」FX用VPS終了　ユーザー領域内に不正プログラム、データ返却不能",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
-      "time_iso": "2026-12-25T09:13:44+09:00",
-      "excerpt": "不正アクセスにより利用者のFX口座で不正取引による損害が発生し、同社への補償申請は2943口座・約29億9800万円に上っていた。",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "itm",
-      "title": "“ギガ売買”できる「メルカリモバイル」終了　わずか2年4カ月と短命に終わる",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004395/",
-      "time_iso": "2026-12-25T08:46:26+09:00",
-      "excerpt": "余ったデータ容量（ギガ）を、ユーザー同士でメルカリを通じて1GB単位で売買できる機能を武器に2025年3月に始めたが、わずか2年4カ月での終了となる。",
-      "trend_score": 0.75
-    },
-    {
-      "source": "itm",
-      "title": "”映え”より気にすべきもの　漫画「1週間後に生成AIで恥をかく新入社員」【残り3日】",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004312/",
-      "time_iso": "2026-12-25T08:00:00+09:00",
-      "excerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+      "source": "hn",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "time_iso": "2026-12-26T08:17:07+09:00",
+      "excerpt": "46 points ・ 15 comments",
       "trend_score": 0.6667
     },
     {
       "source": "hn",
-      "title": "Ombrine – a web browser written from scratch in Go",
-      "url": "https://github.com/ombrine/ombrine",
-      "time_iso": "2026-12-25T07:37:23+09:00",
-      "excerpt": "53 points ・ 39 comments",
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "time_iso": "2026-12-26T07:34:07+09:00",
+      "excerpt": "49 points ・ 13 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "hn",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "time_iso": "2026-12-26T05:26:59+09:00",
+      "excerpt": "117 points ・ 54 comments",
+      "trend_score": 0.4
+    },
+    {
+      "source": "hn",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "time_iso": "2026-12-26T05:05:39+09:00",
+      "excerpt": "99 points ・ 55 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "hn",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "time_iso": "2026-12-26T04:53:20+09:00",
+      "excerpt": "157 points ・ 327 comments",
+      "trend_score": 0.8667
+    },
+    {
+      "source": "hn",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "time_iso": "2026-12-26T03:32:19+09:00",
+      "excerpt": "121 points ・ 5 comments",
       "trend_score": 0.5333
+    },
+    {
+      "source": "hn",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "time_iso": "2026-12-26T03:01:56+09:00",
+      "excerpt": "736 points ・ 243 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "time_iso": "2026-12-26T02:57:49+09:00",
+      "excerpt": "78 points ・ 23 comments",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "hn",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "time_iso": "2026-12-26T00:49:54+09:00",
+      "excerpt": "291 points ・ 111 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "hn",
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "time_iso": "2026-12-25T23:11:51+09:00",
+      "excerpt": "103 points ・ 40 comments",
+      "trend_score": 0.0667
+    },
+    {
+      "source": "hn",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "time_iso": "2026-12-25T22:35:44+09:00",
+      "excerpt": "577 points ・ 190 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "hn",
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "time_iso": "2026-12-25T21:03:11+09:00",
+      "excerpt": "55 points ・ 13 comments",
+      "trend_score": 0.1333
+    },
+    {
+      "source": "itm",
+      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "time_iso": "2026-12-25T18:00:00+09:00",
+      "excerpt": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "itm",
+      "title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
+      "time_iso": "2026-12-25T16:24:00+09:00",
+      "excerpt": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "itm",
+      "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+      "time_iso": "2026-12-25T15:35:00+09:00",
+      "excerpt": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。",
+      "trend_score": 0.75
+    },
+    {
+      "source": "itm",
+      "title": "刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
+      "time_iso": "2026-12-25T14:07:07+09:00",
+      "excerpt": "最高裁は24日、刑事手続きのデジタル化に向けて開発中の新システムの一部の機能について、利用開始時期を当初予定の令和9年3月から延期すると明らかにした。",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "time_iso": "2026-12-25T13:38:21+09:00",
+      "excerpt": "108 points ・ 62 comments",
+      "trend_score": 0.2
+    },
+    {
+      "source": "itm",
+      "title": "なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+      "time_iso": "2026-12-25T13:30:37+09:00",
+      "excerpt": "約441万件の個人情報が漏えいした、楽天証券への不正アクセス。なぜ本番用データをステージング環境に使ってしまったのか。攻撃者は、外から見えないはずの環境をどう見つけたのか。アイティメディアの動画メディア「TechLIVE」の人気セキュリティ番組『攻撃者の目』で、日本ハッカー協会代表理事の杉浦隆幸氏が語った。",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "itm",
+      "title": "チューリッヒ生命、個人情報など最大150万件漏えい　解約済みや資料請求者も対象",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
+      "time_iso": "2026-12-25T13:15:28+09:00",
+      "excerpt": "漏えいしたのは、証券番号、氏名、生年月日、電話番号、住所、メールアドレス、顧客番号、募集人コード、募集人登録番号。",
+      "trend_score": 0.5
+    },
+    {
+      "source": "itm",
+      "title": "セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+      "time_iso": "2026-12-25T12:49:11+09:00",
+      "excerpt": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "itm",
+      "title": "「楽天ペイ」全iOSで一部機能停止　残高の銀行出金など　iOS 26未満はチャージも不可",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/",
+      "time_iso": "2026-12-25T11:56:02+09:00",
+      "excerpt": "iOS 26未満、iOS 18未満ではさらに制限が加わるため、アップデートを呼び掛けている。",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "itm",
+      "title": "老舗ISP「ベッコアメ」終了へ　32年の歴史に幕　「設備老朽化」で　GMOインターネットが発表",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004401/",
+      "time_iso": "2026-12-25T10:55:50+09:00",
+      "excerpt": "「設備の老朽化と、今後も安定的にサービスを提供し続けることが困難なため」",
+      "trend_score": 0.25
+    },
+    {
+      "source": "itm",
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "time_iso": "2026-12-25T10:38:45+09:00",
+      "excerpt": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
+      "trend_score": 0.1667
+    },
+    {
+      "source": "itm",
+      "title": "「GMOイエラエ」上場承認　「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004398/",
+      "time_iso": "2026-12-25T10:29:51+09:00",
+      "excerpt": "GMOグループ各社への不正アクセスによるサービス停止や情報漏えいなどが相次ぐ中、荒波の上場となりそうだ。",
+      "trend_score": 0.0833
     },
     {
       "source": "tc",
@@ -55,47 +239,7 @@
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "time_iso": "2026-12-25T07:32:42+09:00",
       "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art an",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "time_iso": "2026-12-25T06:42:31+09:00",
-      "excerpt": "133 points ・ 34 comments",
-      "trend_score": 0.8
-    },
-    {
-      "source": "hn",
-      "title": "Roc is sans-io",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "time_iso": "2026-12-25T05:40:16+09:00",
-      "excerpt": "91 points ・ 15 comments",
-      "trend_score": 0.4667
-    },
-    {
-      "source": "hn",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "time_iso": "2026-12-25T04:48:05+09:00",
-      "excerpt": "308 points ・ 73 comments",
-      "trend_score": 0.8667
-    },
-    {
-      "source": "hn",
-      "title": "An Ode to Header Files",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "time_iso": "2026-12-25T03:33:57+09:00",
-      "excerpt": "109 points ・ 74 comments",
-      "trend_score": 0.2
-    },
-    {
-      "source": "hn",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "time_iso": "2026-12-25T02:05:01+09:00",
-      "excerpt": "195 points ・ 86 comments",
-      "trend_score": 0.4
+      "trend_score": 0.8333
     },
     {
       "source": "tc",
@@ -103,7 +247,7 @@
       "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
       "time_iso": "2026-12-25T01:38:02+09:00",
       "excerpt": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "trend_score": 0.9167
+      "trend_score": 0.75
     },
     {
       "source": "tc",
@@ -111,15 +255,7 @@
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "time_iso": "2026-12-25T01:01:28+09:00",
       "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "hn",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "time_iso": "2026-12-25T00:42:51+09:00",
-      "excerpt": "414 points ・ 200 comments",
-      "trend_score": 0.7333
+      "trend_score": 0.6667
     },
     {
       "source": "tc",
@@ -127,7 +263,7 @@
       "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
       "time_iso": "2026-12-25T00:40:17+09:00",
       "excerpt": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "trend_score": 0.75
+      "trend_score": 0.5833
     },
     {
       "source": "tc",
@@ -135,7 +271,7 @@
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "time_iso": "2026-12-25T00:00:00+09:00",
       "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "trend_score": 0.6667
+      "trend_score": 0.5
     },
     {
       "source": "pk",
@@ -151,79 +287,7 @@
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
       "time_iso": "2026-12-24T22:45:26+09:00",
       "excerpt": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "itm",
-      "title": "「XServer VPS」全プランの申し込みを一時停止へ　在庫逼迫で　再開は27年3月",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004390/",
-      "time_iso": "2026-12-24T21:21:18+09:00",
-      "excerpt": "エックスサーバーは12月28日午後2時、VPSサービス「XServer VPS」全プランの新規・追加申し込みの受け付けを一時停止する。サーバの在庫が逼迫しているためで、2027年3月1日に再開する予定だ。契約中のサーバは引き続き利用できる。",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "itm",
-      "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-      "time_iso": "2026-12-24T20:25:45+09:00",
-      "excerpt": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。",
-      "trend_score": 0.5
-    },
-    {
-      "source": "hn",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "time_iso": "2026-12-24T20:23:22+09:00",
-      "excerpt": "676 points ・ 1017 comments",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "itm",
-      "title": "「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
-      "time_iso": "2026-12-24T14:40:13+09:00",
-      "excerpt": "韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。",
       "trend_score": 0.4167
-    },
-    {
-      "source": "itm",
-      "title": "じゃんぱら、約78万件の個人情報漏えい　一部は口座番号も　委託先の開発環境経由で不正アクセス",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-      "time_iso": "2026-12-24T12:47:28+09:00",
-      "excerpt": "一部は本人確認書類の種類と番号、銀行口座名義や口座番号も含む。",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "itm",
-      "title": "競輪の基幹システムに不正アクセス、24日の全レース中止　「競輪公式投票CTC」会員情報流出か",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
-      "time_iso": "2026-12-24T12:05:07+09:00",
-      "excerpt": "漏えいした可能性があるのは、「KEIRIN.JP」（「競輪公式投票CTC」会員）の顧客情報で、範囲と影響は調査中。",
-      "trend_score": 0.25
-    },
-    {
-      "source": "itm",
-      "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-      "time_iso": "2026-12-24T12:04:00+09:00",
-      "excerpt": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "itm",
-      "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
-      "time_iso": "2026-12-24T11:21:00+09:00",
-      "excerpt": "氏名や住所、銀行口座情報、購入情報などが含まれる一方、クレジットカード情報は含まれていないという。",
-      "trend_score": 0.0833
-    },
-    {
-      "source": "hn",
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "time_iso": "2026-12-24T08:50:16+09:00",
-      "excerpt": "177 points ・ 321 comments",
-      "trend_score": 0.6
     },
     {
       "source": "tc",
@@ -231,22 +295,6 @@
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "time_iso": "2026-12-24T07:19:38+09:00",
       "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "trend_score": 0.5
-    },
-    {
-      "source": "hn",
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "time_iso": "2026-12-24T05:50:59+09:00",
-      "excerpt": "121 points ・ 69 comments",
-      "trend_score": 0.2667
-    },
-    {
-      "source": "hn",
-      "title": "Show HN: Say Sans – see how English sounds",
-      "url": "https://adam.am/saysans/",
-      "time_iso": "2026-12-24T05:34:29+09:00",
-      "excerpt": "164 points ・ 90 comments",
       "trend_score": 0.3333
     },
     {
@@ -255,15 +303,7 @@
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "time_iso": "2026-12-24T04:27:01+09:00",
       "excerpt": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal ",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "hn",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "time_iso": "2026-12-24T04:17:45+09:00",
-      "excerpt": "1003 points ・ 368 comments",
-      "trend_score": 1.0
+      "trend_score": 0.25
     },
     {
       "source": "tc",
@@ -271,7 +311,7 @@
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "time_iso": "2026-12-24T03:51:10+09:00",
       "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne",
-      "trend_score": 0.3333
+      "trend_score": 0.1667
     },
     {
       "source": "tc",
@@ -279,23 +319,7 @@
       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "time_iso": "2026-12-24T03:12:10+09:00",
       "excerpt": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "trend_score": 0.25
-    },
-    {
-      "source": "hn",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "time_iso": "2026-12-24T02:13:48+09:00",
-      "excerpt": "1342 points ・ 165 comments",
-      "trend_score": 0.1333
-    },
-    {
-      "source": "tc",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "time_iso": "2026-12-24T01:43:29+09:00",
-      "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "trend_score": 0.1667
+      "trend_score": 0.0833
     },
     {
       "source": "pk",
@@ -304,22 +328,6 @@
       "time_iso": "2026-12-24T00:37:03+09:00",
       "excerpt": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...",
       "trend_score": 0.9167
-    },
-    {
-      "source": "hn",
-      "title": "I spent three months investigating Pangram's false positives",
-      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "time_iso": "2026-12-23T23:39:11+09:00",
-      "excerpt": "82 points ・ 31 comments",
-      "trend_score": 0.0667
-    },
-    {
-      "source": "tc",
-      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "time_iso": "2026-12-23T23:24:32+09:00",
-      "excerpt": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-      "trend_score": 0.0833
     },
     {
       "source": "pk",
@@ -336,14 +344,6 @@
       "time_iso": "2026-12-22T00:05:17+09:00",
       "excerpt": "JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 years of building IDEs, we’re redefining them – b...",
       "trend_score": 0.75
-    },
-    {
-      "source": "hn",
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "time_iso": "2026-12-21T23:59:51+09:00",
-      "excerpt": "699 points ・ 95 comments",
-      "trend_score": 0.9333
     },
     {
       "source": "pk",
