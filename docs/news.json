@@ -1,45 +1,245 @@
 {
-  "generated_at": "2026-12-28T10:48:25.162600+09:00",
+  "generated_at": "2026-12-29T13:03:36.965862+09:00",
   "items": [
     {
-      "source": "hn",
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "time_iso": "2026-12-28T10:14:56+09:00",
-      "excerpt": "17 points ・ 22 comments",
-      "trend_score": 0.6
+      "source": "itm",
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "time_iso": "2026-12-29T12:00:00+09:00",
+      "excerpt": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ",
+      "trend_score": 1.0
+    },
+    {
+      "source": "itm",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "time_iso": "2026-12-29T11:54:02+09:00",
+      "excerpt": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進め",
+      "trend_score": 0.9167
     },
     {
       "source": "hn",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "time_iso": "2026-12-28T09:56:44+09:00",
-      "excerpt": "61 points ・ 23 comments",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "time_iso": "2026-12-29T10:30:04+09:00",
+      "excerpt": "34 points ・ 14 comments",
+      "trend_score": 0.5333
+    },
+    {
+      "source": "hn",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "time_iso": "2026-12-29T10:13:50+09:00",
+      "excerpt": "57 points ・ 23 comments",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "time_iso": "2026-12-29T09:18:46+09:00",
+      "excerpt": "47 points ・ 9 comments",
+      "trend_score": 0.1333
+    },
+    {
+      "source": "tc",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "time_iso": "2026-12-29T07:30:28+09:00",
+      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defen",
       "trend_score": 1.0
     },
     {
       "source": "hn",
-      "title": "I want my MTV Rewind",
-      "url": "https://wantmymtv.org/",
-      "time_iso": "2026-12-28T09:54:50+09:00",
-      "excerpt": "4 points ・ 1 comments",
-      "trend_score": 0.1333
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "time_iso": "2026-12-29T07:13:22+09:00",
+      "excerpt": "142 points ・ 25 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "tc",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "time_iso": "2026-12-29T06:27:00+09:00",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "tc",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "time_iso": "2026-12-29T06:24:37+09:00",
+      "excerpt": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia ch",
+      "trend_score": 0.8333
     },
     {
       "source": "hn",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "time_iso": "2026-12-28T09:46:43+09:00",
-      "excerpt": "28 points ・ 3 comments",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "time_iso": "2026-12-29T05:36:56+09:00",
+      "excerpt": "778 points ・ 272 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "hn",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "time_iso": "2026-12-29T05:36:07+09:00",
+      "excerpt": "1388 points ・ 308 comments",
+      "trend_score": 0.8
+    },
+    {
+      "source": "tc",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "time_iso": "2026-12-29T05:33:01+09:00",
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competi",
+      "trend_score": 0.75
+    },
+    {
+      "source": "hn",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "time_iso": "2026-12-29T05:16:25+09:00",
+      "excerpt": "685 points ・ 331 comments",
+      "trend_score": 0.4
+    },
+    {
+      "source": "hn",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "time_iso": "2026-12-29T04:51:59+09:00",
+      "excerpt": "357 points ・ 197 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "tc",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "time_iso": "2026-12-29T04:41:10+09:00",
+      "excerpt": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "time_iso": "2026-12-29T04:39:32+09:00",
+      "excerpt": "345 points ・ 111 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "tc",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "time_iso": "2026-12-29T04:08:14+09:00",
+      "excerpt": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going eas",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "hn",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "time_iso": "2026-12-29T02:00:54+09:00",
+      "excerpt": "483 points ・ 118 comments",
       "trend_score": 0.8667
     },
     {
       "source": "hn",
-      "title": "Yes, P-256 is probably cooked",
-      "url": "https://int08h.com/post/how-cooked-are-your-keys/",
-      "time_iso": "2026-12-28T09:44:18+09:00",
-      "excerpt": "7 points ・ 2 comments",
-      "trend_score": 0.0667
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "time_iso": "2026-12-29T01:52:49+09:00",
+      "excerpt": "699 points ・ 118 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "tc",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "time_iso": "2026-12-29T01:00:00+09:00",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment",
+      "trend_score": 0.5
+    },
+    {
+      "source": "tc",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "time_iso": "2026-12-29T00:00:00+09:00",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Star",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "tc",
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "time_iso": "2026-12-28T23:04:00+09:00",
+      "excerpt": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "hn",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "time_iso": "2026-12-28T22:41:43+09:00",
+      "excerpt": "534 points ・ 145 comments",
+      "trend_score": 0.2
+    },
+    {
+      "source": "itm",
+      "title": "「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+      "time_iso": "2026-12-28T19:04:15+09:00",
+      "excerpt": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "itm",
+      "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割　離職には繋がらず　民間調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
+      "time_iso": "2026-12-28T17:45:00+09:00",
+      "excerpt": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。",
+      "trend_score": 0.75
+    },
+    {
+      "source": "itm",
+      "title": "イオンネットスーパーに不正アクセス、サービスを一時停止　影響範囲は調査中",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+      "time_iso": "2026-12-28T16:53:46+09:00",
+      "excerpt": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "itm",
+      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "time_iso": "2026-12-28T14:06:29+09:00",
+      "excerpt": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "itm",
+      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "time_iso": "2026-12-28T14:05:51+09:00",
+      "excerpt": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based R",
+      "trend_score": 0.5
+    },
+    {
+      "source": "itm",
+      "title": "海南の家庭用品76社、AIで新分野へ　国のクラスター計画承認　ペット・介護用品に挑む",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
+      "time_iso": "2026-12-28T13:31:46+09:00",
+      "excerpt": "和歌山県の家庭用品製造業76社を対象とする「地域産業クラスター計画」が国に承認され、県は海南市などと連携して、AIを活用した生産性向上や設備投資への補助、人材確保を進める。",
+      "trend_score": 0.4167
+    },
+    {
+      "source": "itm",
+      "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+      "time_iso": "2026-12-28T11:22:32+09:00",
+      "excerpt": "システムの組み込みIDの無効化が完全ではなかったため、第三者がこのIDを利用し、初期アクセスを得たものと推定している。",
+      "trend_score": 0.3333
     },
     {
       "source": "itm",
@@ -47,31 +247,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
       "time_iso": "2026-12-28T09:35:10+09:00",
       "excerpt": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "Open Source Is Broken",
-      "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
-      "time_iso": "2026-12-28T09:25:12+09:00",
-      "excerpt": "18 points ・ 5 comments",
-      "trend_score": 0.4
-    },
-    {
-      "source": "hn",
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "time_iso": "2026-12-28T09:21:13+09:00",
-      "excerpt": "8 points ・ 0 comments",
-      "trend_score": 0.2667
-    },
-    {
-      "source": "hn",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "time_iso": "2026-12-28T09:19:36+09:00",
-      "excerpt": "11 points ・ 0 comments",
-      "trend_score": 0.2
+      "trend_score": 0.25
     },
     {
       "source": "itm",
@@ -79,7 +255,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
       "time_iso": "2026-12-28T08:29:47+09:00",
       "excerpt": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。",
-      "trend_score": 0.9167
+      "trend_score": 0.1667
     },
     {
       "source": "itm",
@@ -87,31 +263,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
       "time_iso": "2026-12-28T08:00:00+09:00",
       "excerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "itm",
-      "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-      "time_iso": "2026-12-28T07:58:56+09:00",
-      "excerpt": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
-      "trend_score": 0.75
-    },
-    {
-      "source": "itm",
-      "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ　“人が作ったBGM”にこだわる理由を聞いた",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
-      "time_iso": "2026-12-28T07:30:00+09:00",
-      "excerpt": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "itm",
-      "title": "しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
-      "time_iso": "2026-12-28T07:20:00+09:00",
-      "excerpt": "全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。テストでは、しつこい営業にAIが「警察呼びますよ」と怒る一幕もあったという。大会の様子や顧客AIの開発の裏側を取材した。",
-      "trend_score": 0.5833
+      "trend_score": 0.0833
     },
     {
       "source": "tc",
@@ -119,7 +271,7 @@
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "time_iso": "2026-12-28T07:15:00+09:00",
       "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World ",
-      "trend_score": 1.0
+      "trend_score": 0.25
     },
     {
       "source": "tc",
@@ -127,7 +279,15 @@
       "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
       "time_iso": "2026-12-28T07:00:00+09:00",
       "excerpt": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "trend_score": 0.9167
+      "trend_score": 0.1667
+    },
+    {
+      "source": "hn",
+      "title": "DOS64SMP – x86-64 DOS Extender",
+      "url": "https://github.com/TheWhiteAmbit/dos64smp",
+      "time_iso": "2026-12-28T06:19:58+09:00",
+      "excerpt": "33 points ・ 1 comments",
+      "trend_score": 0.3333
     },
     {
       "source": "tc",
@@ -135,183 +295,23 @@
       "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
       "time_iso": "2026-12-28T05:46:37+09:00",
       "excerpt": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "tc",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "time_iso": "2026-12-28T04:32:22+09:00",
-      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "trend_score": 0.75
-    },
-    {
-      "source": "tc",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "time_iso": "2026-12-28T02:18:49+09:00",
-      "excerpt": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "tc",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "time_iso": "2026-12-28T02:00:00+09:00",
-      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s persona",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "hn",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "time_iso": "2026-12-28T01:51:00+09:00",
-      "excerpt": "462 points ・ 87 comments",
-      "trend_score": 0.8
-    },
-    {
-      "source": "tc",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "time_iso": "2026-12-28T01:00:00+09:00",
-      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Start",
-      "trend_score": 0.5
-    },
-    {
-      "source": "hn",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "time_iso": "2026-12-28T00:05:27+09:00",
-      "excerpt": "223 points ・ 100 comments",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "hn",
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "time_iso": "2026-12-28T00:02:38+09:00",
-      "excerpt": "1049 points ・ 478 comments",
-      "trend_score": 0.9333
-    },
-    {
-      "source": "tc",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "time_iso": "2026-12-28T00:00:00+09:00",
-      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield ",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "hn",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "time_iso": "2026-12-27T22:45:12+09:00",
-      "excerpt": "329 points ・ 67 comments",
-      "trend_score": 0.4667
-    },
-    {
-      "source": "hn",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "time_iso": "2026-12-27T22:29:24+09:00",
-      "excerpt": "355 points ・ 281 comments",
-      "trend_score": 0.5333
-    },
-    {
-      "source": "hn",
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "time_iso": "2026-12-27T20:10:56+09:00",
-      "excerpt": "548 points ・ 170 comments",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "itm",
-      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "time_iso": "2026-12-27T12:00:00+09:00",
-      "excerpt": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based R",
-      "trend_score": 0.5
-    },
-    {
-      "source": "itm",
-      "title": "AIに丸投げ……で失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
-      "time_iso": "2026-12-27T09:30:00+09:00",
-      "excerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "tc",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "time_iso": "2026-12-27T06:30:32+09:00",
-      "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers ",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "tc",
-      "title": "It’s a tough time for influencers",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "time_iso": "2026-12-27T05:56:38+09:00",
-      "excerpt": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "trend_score": 0.25
-    },
-    {
-      "source": "tc",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "time_iso": "2026-12-27T03:25:12+09:00",
-      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "tc",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "time_iso": "2026-12-27T01:00:00+09:00",
-      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Bat",
-      "trend_score": 0.0833
-    },
-    {
-      "source": "itm",
-      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
-      "time_iso": "2026-12-26T16:22:44+09:00",
-      "excerpt": "炎天下の草取りを減らしたい。そんな思いから仲間と自作した水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞した。市販ラジコンでの試作から、モーターの故障を経て自動走行型に至るまでを発案者に聞いた。",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "itm",
-      "title": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
-      "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
-      "time_iso": "2026-12-26T09:30:00+09:00",
-      "excerpt": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "trend_score": 0.25
-    },
-    {
-      "source": "itm",
-      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-      "time_iso": "2026-12-25T18:00:00+09:00",
-      "excerpt": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "itm",
-      "title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
-      "time_iso": "2026-12-25T16:24:00+09:00",
-      "excerpt": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
       "trend_score": 0.0833
     },
     {
       "source": "hn",
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "time_iso": "2026-12-25T11:05:02+09:00",
-      "excerpt": "129 points ・ 35 comments",
-      "trend_score": 0.7333
+      "title": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "time_iso": "2026-12-27T11:22:32+09:00",
+      "excerpt": "86 points ・ 14 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "hn",
+      "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+      "url": "https://github.com/swipt-automation/Swipterm",
+      "time_iso": "2026-12-27T08:11:07+09:00",
+      "excerpt": "5 points ・ 0 comments",
+      "trend_score": 0.0667
     },
     {
       "source": "pk",
