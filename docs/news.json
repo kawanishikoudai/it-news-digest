@@ -1,13 +1,197 @@
 {
-  "generated_at": "2026-12-30T11:19:23.584708+09:00",
+  "generated_at": "2026-12-31T11:01:13.387709+09:00",
   "items": [
     {
+      "source": "itm",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "time_iso": "2026-12-31T10:00:00+09:00",
+      "excerpt": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspa",
+      "trend_score": 1.0
+    },
+    {
       "source": "hn",
-      "title": "ChatGPT is not your friend",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "time_iso": "2026-12-30T10:09:28+09:00",
-      "excerpt": "52 points ・ 24 comments",
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "time_iso": "2026-12-31T08:00:52+09:00",
+      "excerpt": "60 points ・ 23 comments",
+      "trend_score": 0.5333
+    },
+    {
+      "source": "hn",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "time_iso": "2026-12-31T07:47:32+09:00",
+      "excerpt": "288 points ・ 121 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "Running Windows NT on a PlayStation 2",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "time_iso": "2026-12-31T07:37:27+09:00",
+      "excerpt": "41 points ・ 18 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "hn",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "time_iso": "2026-12-31T07:09:49+09:00",
+      "excerpt": "100 points ・ 29 comments",
+      "trend_score": 0.8
+    },
+    {
+      "source": "hn",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "time_iso": "2026-12-31T06:55:29+09:00",
+      "excerpt": "142 points ・ 76 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "hn",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "time_iso": "2026-12-31T05:12:23+09:00",
+      "excerpt": "321 points ・ 125 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "hn",
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "time_iso": "2026-12-31T04:51:05+09:00",
+      "excerpt": "114 points ・ 59 comments",
+      "trend_score": 0.1333
+    },
+    {
+      "source": "hn",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "time_iso": "2026-12-31T03:58:40+09:00",
+      "excerpt": "38 points ・ 10 comments",
+      "trend_score": 0.2
+    },
+    {
+      "source": "tc",
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "time_iso": "2026-12-31T03:49:46+09:00",
+      "excerpt": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "time_iso": "2026-12-31T02:21:28+09:00",
+      "excerpt": "319 points ・ 192 comments",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "tc",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "time_iso": "2026-12-31T02:05:00+09:00",
+      "excerpt": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents a",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "time_iso": "2026-12-31T01:50:14+09:00",
+      "excerpt": "928 points ・ 459 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "tc",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "time_iso": "2026-12-31T01:45:00+09:00",
+      "excerpt": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "hn",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "time_iso": "2026-12-31T01:38:42+09:00",
+      "excerpt": "126 points ・ 44 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "hn",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "time_iso": "2026-12-31T01:38:29+09:00",
+      "excerpt": "749 points ・ 164 comments",
       "trend_score": 0.8667
+    },
+    {
+      "source": "hn",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "time_iso": "2026-12-31T01:34:35+09:00",
+      "excerpt": "402 points ・ 130 comments",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "tc",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "time_iso": "2026-12-31T00:43:18+09:00",
+      "excerpt": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "trend_score": 0.75
+    },
+    {
+      "source": "tc",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "time_iso": "2026-12-31T00:27:00+09:00",
+      "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "tc",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "time_iso": "2026-12-31T00:00:00+09:00",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startu",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "hn",
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "time_iso": "2026-12-30T18:22:20+09:00",
+      "excerpt": "47 points ・ 14 comments",
+      "trend_score": 0.4
+    },
+    {
+      "source": "itm",
+      "title": "EVで長距離帰省、普段は意識しない「帰省先の充電」　横浜⇔岡山の往復で実感した自宅充電の価値",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004476/",
+      "time_iso": "2026-12-30T18:06:58+09:00",
+      "excerpt": "テスラ「Model 3」で横浜から岡山の実家まで往復約1300kmを走った筆者。道中や帰省先での充電、ハイブリッド車とのエネルギーコスト比較を通じて、EVで長距離移動する際の充電を考える。",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "itm",
+      "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+      "time_iso": "2026-12-30T14:12:48+09:00",
+      "excerpt": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」など",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "itm",
+      "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」　原因はサイト側の実装　独大学が調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+      "time_iso": "2026-12-30T12:00:00+09:00",
+      "excerpt": "ドイツのルール大学ボーフムなどに所属する研究者らが発表した論文「The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web」は、公開されているサイトのパスキーの普及状況と安全性を調査した研究報告だ。",
+      "trend_score": 0.75
     },
     {
       "source": "itm",
@@ -15,7 +199,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
       "time_iso": "2026-12-30T10:00:00+09:00",
       "excerpt": "外国語の投稿もメールも、今や日本語で読める。だが目の前の人の言葉となると、AIはまだ手を焼いている。訳文を文字で見せるAIグラスと、音声で聞かせるAIグラス。両方を試してみると、速ければいい、正確ならいいという単純な話でもなさそうだ。「DeepL Voice」が音声から音声への翻訳に踏み出した今、リアルタイム翻訳はどう",
-      "trend_score": 1.0
+      "trend_score": 0.6667
     },
     {
       "source": "tc",
@@ -23,15 +207,7 @@
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "time_iso": "2026-12-30T09:02:26+09:00",
       "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "time_iso": "2026-12-30T08:33:38+09:00",
-      "excerpt": "130 points ・ 7 comments",
-      "trend_score": 0.9333
+      "trend_score": 0.5
     },
     {
       "source": "tc",
@@ -39,7 +215,7 @@
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "time_iso": "2026-12-30T08:23:56+09:00",
       "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "trend_score": 0.9167
+      "trend_score": 0.4167
     },
     {
       "source": "itm",
@@ -47,31 +223,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
       "time_iso": "2026-12-30T07:29:31+09:00",
       "excerpt": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとして",
-      "trend_score": 0.9167
-    },
-    {
-      "source": "hn",
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "time_iso": "2026-12-30T07:09:08+09:00",
-      "excerpt": "307 points ・ 223 comments",
-      "trend_score": 0.5333
-    },
-    {
-      "source": "hn",
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "time_iso": "2026-12-30T05:50:58+09:00",
-      "excerpt": "309 points ・ 241 comments",
-      "trend_score": 0.8
-    },
-    {
-      "source": "hn",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "time_iso": "2026-12-30T05:17:47+09:00",
-      "excerpt": "162 points ・ 27 comments",
-      "trend_score": 0.3333
+      "trend_score": 0.5833
     },
     {
       "source": "tc",
@@ -79,15 +231,7 @@
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "time_iso": "2026-12-30T05:15:00+09:00",
       "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business ",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "hn",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "time_iso": "2026-12-30T05:01:30+09:00",
-      "excerpt": "763 points ・ 296 comments",
-      "trend_score": 1.0
+      "trend_score": 0.3333
     },
     {
       "source": "tc",
@@ -95,31 +239,7 @@
       "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
       "time_iso": "2026-12-30T04:44:30+09:00",
       "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want",
-      "trend_score": 0.75
-    },
-    {
-      "source": "hn",
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "time_iso": "2026-12-30T04:14:09+09:00",
-      "excerpt": "153 points ・ 75 comments",
-      "trend_score": 0.2
-    },
-    {
-      "source": "hn",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "time_iso": "2026-12-30T02:06:32+09:00",
-      "excerpt": "173 points ・ 19 comments",
-      "trend_score": 0.6
-    },
-    {
-      "source": "hn",
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "time_iso": "2026-12-30T01:56:17+09:00",
-      "excerpt": "598 points ・ 243 comments",
-      "trend_score": 0.6667
+      "trend_score": 0.25
     },
     {
       "source": "tc",
@@ -127,7 +247,7 @@
       "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
       "time_iso": "2026-12-30T01:17:00+09:00",
       "excerpt": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advant",
-      "trend_score": 0.6667
+      "trend_score": 0.1667
     },
     {
       "source": "tc",
@@ -135,63 +255,15 @@
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "time_iso": "2026-12-30T01:05:00+09:00",
       "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "tc",
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "time_iso": "2026-12-30T01:00:00+09:00",
-      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battl",
-      "trend_score": 0.5
+      "trend_score": 0.0833
     },
     {
       "source": "hn",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "time_iso": "2026-12-30T00:45:09+09:00",
-      "excerpt": "457 points ・ 116 comments",
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "time_iso": "2026-12-29T22:00:09+09:00",
+      "excerpt": "17 points ・ 6 comments",
       "trend_score": 0.0667
-    },
-    {
-      "source": "tc",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "time_iso": "2026-12-30T00:45:00+09:00",
-      "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI com",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "hn",
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "time_iso": "2026-12-30T00:33:56+09:00",
-      "excerpt": "115 points ・ 50 comments",
-      "trend_score": 0.4
-    },
-    {
-      "source": "tc",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "time_iso": "2026-12-30T00:00:00+09:00",
-      "excerpt": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are ",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "hn",
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-      "time_iso": "2026-12-29T23:34:50+09:00",
-      "excerpt": "375 points ・ 121 comments",
-      "trend_score": 0.1333
-    },
-    {
-      "source": "hn",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "time_iso": "2026-12-29T23:16:35+09:00",
-      "excerpt": "1546 points ・ 769 comments",
-      "trend_score": 0.7333
     },
     {
       "source": "itm",
@@ -199,23 +271,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
       "time_iso": "2026-12-29T17:12:13+09:00",
       "excerpt": "マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "hn",
-      "title": "Building a joyful and extensive font-testing machine",
-      "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
-      "time_iso": "2026-12-29T16:39:35+09:00",
-      "excerpt": "35 points ・ 2 comments",
-      "trend_score": 0.2667
-    },
-    {
-      "source": "hn",
-      "title": "A £6 radar motion sensor that detects people through a closed door",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "time_iso": "2026-12-29T12:36:59+09:00",
-      "excerpt": "85 points ・ 12 comments",
-      "trend_score": 0.4667
+      "trend_score": 0.5
     },
     {
       "source": "itm",
@@ -223,7 +279,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
       "time_iso": "2026-12-29T12:00:00+09:00",
       "excerpt": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ",
-      "trend_score": 0.75
+      "trend_score": 0.4167
     },
     {
       "source": "itm",
@@ -231,31 +287,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
       "time_iso": "2026-12-29T11:54:02+09:00",
       "excerpt": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進め",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "tc",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "time_iso": "2026-12-29T07:30:28+09:00",
-      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defen",
-      "trend_score": 0.25
-    },
-    {
-      "source": "tc",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "time_iso": "2026-12-29T06:27:00+09:00",
-      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "tc",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "time_iso": "2026-12-29T06:24:37+09:00",
-      "excerpt": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia ch",
-      "trend_score": 0.0833
+      "trend_score": 0.3333
     },
     {
       "source": "itm",
@@ -263,7 +295,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
       "time_iso": "2026-12-28T19:04:15+09:00",
       "excerpt": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。",
-      "trend_score": 0.5833
+      "trend_score": 0.25
     },
     {
       "source": "itm",
@@ -271,7 +303,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
       "time_iso": "2026-12-28T17:45:00+09:00",
       "excerpt": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。",
-      "trend_score": 0.5
+      "trend_score": 0.1667
     },
     {
       "source": "itm",
@@ -279,38 +311,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
       "time_iso": "2026-12-28T16:53:46+09:00",
       "excerpt": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。",
-      "trend_score": 0.4167
-    },
-    {
-      "source": "itm",
-      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-      "time_iso": "2026-12-28T14:06:29+09:00",
-      "excerpt": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "itm",
-      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "time_iso": "2026-12-28T14:05:51+09:00",
-      "excerpt": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based R",
-      "trend_score": 0.25
-    },
-    {
-      "source": "itm",
-      "title": "海南の家庭用品76社、AIで新分野へ　国のクラスター計画承認　ペット・介護用品に挑む",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
-      "time_iso": "2026-12-28T13:31:46+09:00",
-      "excerpt": "和歌山県の家庭用品製造業76社を対象とする「地域産業クラスター計画」が国に承認され、県は海南市などと連携して、AIを活用した生産性向上や設備投資への補助、人材確保を進める。",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "itm",
-      "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
-      "time_iso": "2026-12-28T11:22:32+09:00",
-      "excerpt": "システムの組み込みIDの無効化が完全ではなかったため、第三者がこのIDを利用し、初期アクセスを得たものと推定している。",
       "trend_score": 0.0833
     },
     {
