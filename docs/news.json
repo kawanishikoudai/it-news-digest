@@ -1,77 +1,181 @@
 {
-  "generated_at": "2026-12-31T11:01:13.387709+09:00",
+  "generated_at": "2027-01-01T11:18:41.220997+09:00",
   "items": [
+    {
+      "source": "hn",
+      "title": "Interesting Research from 1926",
+      "url": "https://bcmullins.github.io/research-from-1926/",
+      "time_iso": "2027-01-01T10:27:11+09:00",
+      "excerpt": "9 points ・ 1 comments",
+      "trend_score": 0.3333
+    },
+    {
+      "source": "hn",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://opengamemaster.com/",
+      "time_iso": "2027-01-01T10:22:38+09:00",
+      "excerpt": "8 points ・ 5 comments",
+      "trend_score": 0.1333
+    },
+    {
+      "source": "hn",
+      "title": "Wriston, Havelock, and the Return of Orality",
+      "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+      "time_iso": "2027-01-01T09:47:08+09:00",
+      "excerpt": "14 points ・ 1 comments",
+      "trend_score": 0.0667
+    },
+    {
+      "source": "hn",
+      "title": "The $25B Eigenvector [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "time_iso": "2027-01-01T09:33:49+09:00",
+      "excerpt": "41 points ・ 12 comments",
+      "trend_score": 0.8
+    },
+    {
+      "source": "tc",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "time_iso": "2027-01-01T09:27:13+09:00",
+      "excerpt": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "trend_score": 1.0
+    },
+    {
+      "source": "hn",
+      "title": "What Do People Do All Day?",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "time_iso": "2027-01-01T08:45:18+09:00",
+      "excerpt": "184 points ・ 132 comments",
+      "trend_score": 0.9333
+    },
+    {
+      "source": "hn",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "time_iso": "2027-01-01T08:40:31+09:00",
+      "excerpt": "66 points ・ 8 comments",
+      "trend_score": 0.6
+    },
+    {
+      "source": "hn",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "time_iso": "2027-01-01T07:33:02+09:00",
+      "excerpt": "277 points ・ 184 comments",
+      "trend_score": 0.7333
+    },
+    {
+      "source": "hn",
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "time_iso": "2027-01-01T07:28:34+09:00",
+      "excerpt": "86 points ・ 32 comments",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "hn",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "time_iso": "2027-01-01T07:05:10+09:00",
+      "excerpt": "133 points ・ 95 comments",
+      "trend_score": 0.5333
+    },
+    {
+      "source": "hn",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "time_iso": "2027-01-01T07:05:00+09:00",
+      "excerpt": "147 points ・ 101 comments",
+      "trend_score": 0.2667
+    },
+    {
+      "source": "hn",
+      "title": "Fil-C Forks",
+      "url": "https://fil-c.org/forks",
+      "time_iso": "2027-01-01T06:41:33+09:00",
+      "excerpt": "95 points ・ 3 comments",
+      "trend_score": 0.4
+    },
+    {
+      "source": "hn",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "time_iso": "2027-01-01T05:43:39+09:00",
+      "excerpt": "712 points ・ 512 comments",
+      "trend_score": 0.4667
+    },
+    {
+      "source": "tc",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "time_iso": "2027-01-01T04:27:58+09:00",
+      "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "trend_score": 0.9167
+    },
+    {
+      "source": "hn",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "time_iso": "2027-01-01T03:35:42+09:00",
+      "excerpt": "593 points ・ 144 comments",
+      "trend_score": 1.0
+    },
+    {
+      "source": "tc",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "time_iso": "2027-01-01T03:30:00+09:00",
+      "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "trend_score": 0.8333
+    },
+    {
+      "source": "tc",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "time_iso": "2027-01-01T03:13:23+09:00",
+      "excerpt": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "trend_score": 0.75
+    },
+    {
+      "source": "hn",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "time_iso": "2027-01-01T01:22:24+09:00",
+      "excerpt": "672 points ・ 534 comments",
+      "trend_score": 0.8667
+    },
+    {
+      "source": "tc",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "time_iso": "2027-01-01T01:10:00+09:00",
+      "excerpt": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "trend_score": 0.6667
+    },
+    {
+      "source": "tc",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "time_iso": "2027-01-01T01:00:00+09:00",
+      "excerpt": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns t",
+      "trend_score": 0.5833
+    },
+    {
+      "source": "itm",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "time_iso": "2026-12-31T12:00:00+09:00",
+      "excerpt": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが",
+      "trend_score": 1.0
+    },
     {
       "source": "itm",
       "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
       "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
       "time_iso": "2026-12-31T10:00:00+09:00",
       "excerpt": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspa",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "How to install Anubis on SteamOS",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "time_iso": "2026-12-31T08:00:52+09:00",
-      "excerpt": "60 points ・ 23 comments",
-      "trend_score": 0.5333
-    },
-    {
-      "source": "hn",
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "time_iso": "2026-12-31T07:47:32+09:00",
-      "excerpt": "288 points ・ 121 comments",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "Running Windows NT on a PlayStation 2",
-      "url": "https://rgsilva.com/blog/ps2-nt/",
-      "time_iso": "2026-12-31T07:37:27+09:00",
-      "excerpt": "41 points ・ 18 comments",
-      "trend_score": 0.4667
-    },
-    {
-      "source": "hn",
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "time_iso": "2026-12-31T07:09:49+09:00",
-      "excerpt": "100 points ・ 29 comments",
-      "trend_score": 0.8
-    },
-    {
-      "source": "hn",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "time_iso": "2026-12-31T06:55:29+09:00",
-      "excerpt": "142 points ・ 76 comments",
-      "trend_score": 0.6
-    },
-    {
-      "source": "hn",
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "time_iso": "2026-12-31T05:12:23+09:00",
-      "excerpt": "321 points ・ 125 comments",
-      "trend_score": 0.2667
-    },
-    {
-      "source": "hn",
-      "title": "Terminal Graphics Kit",
-      "url": "https://www.tgk.dev/",
-      "time_iso": "2026-12-31T04:51:05+09:00",
-      "excerpt": "114 points ・ 59 comments",
-      "trend_score": 0.1333
-    },
-    {
-      "source": "hn",
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "time_iso": "2026-12-31T03:58:40+09:00",
-      "excerpt": "38 points ・ 10 comments",
-      "trend_score": 0.2
+      "trend_score": 0.9167
     },
     {
       "source": "tc",
@@ -79,15 +183,7 @@
       "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
       "time_iso": "2026-12-31T03:49:46+09:00",
       "excerpt": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-      "trend_score": 1.0
-    },
-    {
-      "source": "hn",
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "time_iso": "2026-12-31T02:21:28+09:00",
-      "excerpt": "319 points ・ 192 comments",
-      "trend_score": 0.6667
+      "trend_score": 0.5
     },
     {
       "source": "tc",
@@ -95,15 +191,7 @@
       "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
       "time_iso": "2026-12-31T02:05:00+09:00",
       "excerpt": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents a",
-      "trend_score": 0.9167
-    },
-    {
-      "source": "hn",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "time_iso": "2026-12-31T01:50:14+09:00",
-      "excerpt": "928 points ・ 459 comments",
-      "trend_score": 0.9333
+      "trend_score": 0.4167
     },
     {
       "source": "tc",
@@ -111,30 +199,6 @@
       "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
       "time_iso": "2026-12-31T01:45:00+09:00",
       "excerpt": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-      "trend_score": 0.8333
-    },
-    {
-      "source": "hn",
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "time_iso": "2026-12-31T01:38:42+09:00",
-      "excerpt": "126 points ・ 44 comments",
-      "trend_score": 0.7333
-    },
-    {
-      "source": "hn",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "time_iso": "2026-12-31T01:38:29+09:00",
-      "excerpt": "749 points ・ 164 comments",
-      "trend_score": 0.8667
-    },
-    {
-      "source": "hn",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "time_iso": "2026-12-31T01:34:35+09:00",
-      "excerpt": "402 points ・ 130 comments",
       "trend_score": 0.3333
     },
     {
@@ -143,7 +207,7 @@
       "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
       "time_iso": "2026-12-31T00:43:18+09:00",
       "excerpt": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-      "trend_score": 0.75
+      "trend_score": 0.25
     },
     {
       "source": "tc",
@@ -151,7 +215,7 @@
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "time_iso": "2026-12-31T00:27:00+09:00",
       "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "trend_score": 0.6667
+      "trend_score": 0.1667
     },
     {
       "source": "tc",
@@ -159,15 +223,7 @@
       "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
       "time_iso": "2026-12-31T00:00:00+09:00",
       "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startu",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "hn",
-      "title": "Why I love Julia",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "time_iso": "2026-12-30T18:22:20+09:00",
-      "excerpt": "47 points ・ 14 comments",
-      "trend_score": 0.4
+      "trend_score": 0.0833
     },
     {
       "source": "itm",
@@ -175,7 +231,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004476/",
       "time_iso": "2026-12-30T18:06:58+09:00",
       "excerpt": "テスラ「Model 3」で横浜から岡山の実家まで往復約1300kmを走った筆者。道中や帰省先での充電、ハイブリッド車とのエネルギーコスト比較を通じて、EVで長距離移動する際の充電を考える。",
-      "trend_score": 0.9167
+      "trend_score": 0.8333
     },
     {
       "source": "itm",
@@ -183,7 +239,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
       "time_iso": "2026-12-30T14:12:48+09:00",
       "excerpt": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした。取り締まるだけで、「早く続きが見たい」という思いは収まるのか。「鬼滅の刃」など",
-      "trend_score": 0.8333
+      "trend_score": 0.75
     },
     {
       "source": "itm",
@@ -191,7 +247,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
       "time_iso": "2026-12-30T12:00:00+09:00",
       "excerpt": "ドイツのルール大学ボーフムなどに所属する研究者らが発表した論文「The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web」は、公開されているサイトのパスキーの普及状況と安全性を調査した研究報告だ。",
-      "trend_score": 0.75
+      "trend_score": 0.6667
     },
     {
       "source": "itm",
@@ -199,23 +255,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
       "time_iso": "2026-12-30T10:00:00+09:00",
       "excerpt": "外国語の投稿もメールも、今や日本語で読める。だが目の前の人の言葉となると、AIはまだ手を焼いている。訳文を文字で見せるAIグラスと、音声で聞かせるAIグラス。両方を試してみると、速ければいい、正確ならいいという単純な話でもなさそうだ。「DeepL Voice」が音声から音声への翻訳に踏み出した今、リアルタイム翻訳はどう",
-      "trend_score": 0.6667
-    },
-    {
-      "source": "tc",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "time_iso": "2026-12-30T09:02:26+09:00",
-      "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "trend_score": 0.5
-    },
-    {
-      "source": "tc",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "time_iso": "2026-12-30T08:23:56+09:00",
-      "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "trend_score": 0.4167
+      "trend_score": 0.5833
     },
     {
       "source": "itm",
@@ -223,47 +263,15 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
       "time_iso": "2026-12-30T07:29:31+09:00",
       "excerpt": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとして",
-      "trend_score": 0.5833
-    },
-    {
-      "source": "tc",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "time_iso": "2026-12-30T05:15:00+09:00",
-      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business ",
-      "trend_score": 0.3333
-    },
-    {
-      "source": "tc",
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "time_iso": "2026-12-30T04:44:30+09:00",
-      "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want",
-      "trend_score": 0.25
-    },
-    {
-      "source": "tc",
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "time_iso": "2026-12-30T01:17:00+09:00",
-      "excerpt": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advant",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "tc",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "time_iso": "2026-12-30T01:05:00+09:00",
-      "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "trend_score": 0.0833
+      "trend_score": 0.5
     },
     {
       "source": "hn",
-      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-      "time_iso": "2026-12-29T22:00:09+09:00",
-      "excerpt": "17 points ・ 6 comments",
-      "trend_score": 0.0667
+      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+      "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+      "time_iso": "2026-12-30T06:27:10+09:00",
+      "excerpt": "55 points ・ 11 comments",
+      "trend_score": 0.2
     },
     {
       "source": "itm",
@@ -271,7 +279,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
       "time_iso": "2026-12-29T17:12:13+09:00",
       "excerpt": "マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。",
-      "trend_score": 0.5
+      "trend_score": 0.4167
     },
     {
       "source": "itm",
@@ -279,7 +287,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
       "time_iso": "2026-12-29T12:00:00+09:00",
       "excerpt": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ",
-      "trend_score": 0.4167
+      "trend_score": 0.3333
     },
     {
       "source": "itm",
@@ -287,7 +295,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
       "time_iso": "2026-12-29T11:54:02+09:00",
       "excerpt": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進め",
-      "trend_score": 0.3333
+      "trend_score": 0.25
     },
     {
       "source": "itm",
@@ -295,7 +303,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
       "time_iso": "2026-12-28T19:04:15+09:00",
       "excerpt": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。",
-      "trend_score": 0.25
+      "trend_score": 0.1667
     },
     {
       "source": "itm",
@@ -303,14 +311,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
       "time_iso": "2026-12-28T17:45:00+09:00",
       "excerpt": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。",
-      "trend_score": 0.1667
-    },
-    {
-      "source": "itm",
-      "title": "イオンネットスーパーに不正アクセス、サービスを一時停止　影響範囲は調査中",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
-      "time_iso": "2026-12-28T16:53:46+09:00",
-      "excerpt": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。",
       "trend_score": 0.0833
     },
     {
